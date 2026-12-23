@@ -218,7 +218,7 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  padding: var(--space-2) var(--space-3);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -228,8 +228,8 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
 }
 
 .deck-menu-list {
-  margin: 0;
-  padding: var(--space-1) var(--space-2);
+  margin: var(--space-3);
+  padding: 0;
   list-style: none;
   overflow-y: auto;
   font-size: var(--text-sm);
@@ -242,7 +242,7 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
 
 .deck-menu-list a {
   display: block;
-  padding: 0.25rem var(--space-2);
+  padding: 0.125rem var(--space-2);
   border-left: 3px solid transparent;
   color: var(--color-text);
   text-decoration: none;
@@ -260,7 +260,7 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
 
 .deck-menu-note {
   margin: 0;
-  padding: var(--space-2);
+  padding: var(--space-2) var(--space-3);
   border-top: 1px solid var(--color-border);
   color: var(--color-text-muted);
   font-size: var(--text-sm);
@@ -294,7 +294,7 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
 .deck .prose .slide-head h2 {
   max-width: 34ch;
   margin: 0;
-  font-size: clamp(1.375rem, 1rem + 1.2vw, 1.875rem);
+  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
   line-height: var(--leading-heading);
   text-wrap: balance;
 }
@@ -336,8 +336,30 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
   margin: 0 0 var(--space-3);
 }
 
-.deck .slide-text > .callout {
-  margin: var(--space-3) 0 0;
+/* Every content block (labelled callouts, takeaways, checklists, the closing question) has the same box in every deck;
+   only its colors and bar style say what kind it is. */
+.deck .slide-text > :is(.callout, .takeaway, .checklist, .pull-question) {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-4);
+  border-width: 0 0 0 3px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.deck .slide-text > :is(.callout, .takeaway, .checklist) {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.deck .slide-text > .pull-question {
+  background: var(--color-surface);
+}
+
+.deck .slide-text > :is(.callout, .takeaway, .checklist, .pull-question):first-child {
+  margin-top: 0;
+}
+
+.deck .slide-text > :is(.callout, .takeaway, .checklist, .pull-question):last-child {
+  margin-bottom: 0;
 }
 
 .deck .slide-visual .figure {
