@@ -4,7 +4,7 @@ description: '前編（全 2 編）。Pi は小さなエージェントコアと
 pubDate: 2026-10-19T09:00:00+07:00
 updatedDate: 2026-10-21T00:00:00+07:00
 category: AI Agents
-tags: [pi, coding-agents, security, architecture, claude-code]
+tags: [pi, coding-agents, architecture, security]
 featured: false
 draft: false
 qiita:

@@ -3,7 +3,7 @@ title: 'Pi Agent: From Flexibility to Responsibility — Building Reliable Workf
 description: 'Part 2 of 2. What it takes to turn Pi''s flexibility into a reliable, secure workflow: orchestration and observability, recovery, trust and isolation, and a framework for choosing between Pi and an integrated agent.'
 pubDate: 2026-10-21T00:00:00+07:00
 category: AI Agents
-tags: [pi, coding-agents, security, architecture, claude-code]
+tags: [pi, coding-agents, architecture, security]
 featured: false
 draft: false
 ---

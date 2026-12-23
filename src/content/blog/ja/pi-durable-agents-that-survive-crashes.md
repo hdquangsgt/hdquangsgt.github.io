@@ -3,7 +3,7 @@ title: 'Pi Durable：クラッシュを生き延びる AI エージェントを�
 description: 'Durable execution、永続化された会話、タスクのチェックポイント、そしてクラッシュ後に途中まで進んだツール呼び出しへ実際に何が起きるのか。自分自身のプロセスを kill する実行可能なサンプルとともに、Pi Durable を読み解く。'
 pubDate: 2026-10-21T09:00:00+07:00
 category: AI Agents
-tags: [pi, pi-durable, durable-execution, architecture, typescript]
+tags: [pi, architecture]
 featured: false
 draft: false
 qiita:

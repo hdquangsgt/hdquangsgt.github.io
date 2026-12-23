@@ -3,7 +3,7 @@ title: 'Pi Durable: Building AI Agents That Survive Crashes'
 description: 'Durable execution, persistent conversations, task checkpoints and what actually happens to a half-finished tool call after a crash. A walkthrough of Pi Durable with a runnable example that kills its own process.'
 pubDate: 2026-10-21T09:00:00+07:00
 category: AI Agents
-tags: [pi, pi-durable, durable-execution, architecture, typescript]
+tags: [pi, architecture]
 featured: false
 draft: false
 ---

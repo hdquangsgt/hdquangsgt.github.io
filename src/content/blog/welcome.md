@@ -3,7 +3,7 @@ title: 'About this blog: how articles here are written'
 description: 'What this blog covers, and how articles separate documented facts, verified results, and opinion.'
 pubDate: 2026-10-19T08:00:00+07:00
 category: Notes
-tags: [meta, writing]
+tags: []
 featured: true
 ---
 

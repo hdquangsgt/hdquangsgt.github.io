@@ -3,7 +3,7 @@ title: 'Về blog này: các bài viết ở đây được viết như thế n�
 description: 'Blog này viết về AI agent và việc xây hệ thống thực tế. Bài này giải thích cách mỗi nhận định được gắn nhãn theo độ chắc chắn, kèm một ví dụ cụ thể, để bạn biết nên tin đến đâu và tự kiểm chứng thế nào.'
 pubDate: 2026-10-19T08:00:00+07:00
 category: Notes
-tags: [meta, writing]
+tags: []
 featured: true
 ---
 

@@ -3,7 +3,7 @@ title: 'Pi Agent：柔軟性から責任へ — 信頼できるワークフロ�
 description: '後編（全 2 編）。Pi の柔軟性を、信頼でき安全なワークフローに変えるために必要な作業を扱う。オーケストレーションとオブザーバビリティ、実行が止まったときの回復、信頼・パーミッション・分離の違い、そして Pi と統合型エージェントを選ぶ判断の枠組み。'
 pubDate: 2026-10-21T00:00:00+07:00
 category: AI Agents
-tags: [pi, coding-agents, security, architecture, claude-code]
+tags: [pi, coding-agents, architecture, security]
 featured: false
 draft: false
 qiita:

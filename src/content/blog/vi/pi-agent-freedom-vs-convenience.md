@@ -4,7 +4,7 @@ description: 'Bài 1/2. Pi trao cho bạn một lõi agent nhỏ và một API e
 pubDate: 2026-10-19T09:00:00+07:00
 updatedDate: 2026-10-21T00:00:00+07:00
 category: AI Agents
-tags: [pi, coding-agents, security, architecture, claude-code]
+tags: [pi, coding-agents, architecture, security]
 featured: false
 draft: false
 ---

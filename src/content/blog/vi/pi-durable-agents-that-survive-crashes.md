@@ -3,7 +3,7 @@ title: 'Pi Durable: Xây dựng AI agent sống sót qua sự cố'
 description: 'Durable execution, hội thoại được lưu bền, checkpoint của task và điều thực sự xảy ra với một tool call dang dở sau khi crash. Hướng dẫn Pi Durable kèm một ví dụ chạy được, tự kill chính process của nó.'
 pubDate: 2026-10-21T09:00:00+07:00
 category: AI Agents
-tags: [pi, pi-durable, durable-execution, architecture, typescript]
+tags: [pi, architecture]
 featured: false
 draft: false
 ---

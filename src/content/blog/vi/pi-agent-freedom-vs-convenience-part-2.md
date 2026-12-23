@@ -3,7 +3,7 @@ title: 'Pi Agent: Từ linh hoạt đến trách nhiệm — Xây workflow đán
 description: 'Bài 2/2. Cần gì để biến sự linh hoạt của Pi thành một workflow đáng tin cậy và an toàn: điều phối và khả năng quan sát, khôi phục, tin cậy và cô lập, và khung chọn giữa Pi với một agent tích hợp.'
 pubDate: 2026-10-21T00:00:00+07:00
 category: AI Agents
-tags: [pi, coding-agents, security, architecture, claude-code]
+tags: [pi, coding-agents, architecture, security]
 featured: false
 draft: false
 ---

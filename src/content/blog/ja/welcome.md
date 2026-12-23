@@ -3,7 +3,7 @@ title: 'このブログについて：記事の書き方'
 description: 'このブログで扱うテーマと、記事の中でドキュメントに基づく事実、検証した結果、意見をどのように区別しているかについて。'
 pubDate: 2026-10-19T08:00:00+07:00
 category: Notes
-tags: [meta, writing]
+tags: []
 featured: true
 ---
 

@@ -4,7 +4,7 @@ description: 'Hướng dẫn dạng slide về reasoning effort dành cho lập 
 pubDate: 2026-10-22T09:00:00+07:00
 updatedDate: 2026-10-22T22:00:00+07:00
 category: AI Agents
-tags: [thinking-effort, reasoning, ai-agents, evaluation, llm-api]
+tags: [llm, coding-agents]
 featured: false
 draft: false
 slides: true
