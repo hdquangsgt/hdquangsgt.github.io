@@ -372,7 +372,7 @@ html.deck-app .deck-prose:not([data-deck-ready]) {
 
 /* One slide at a time: text beside its diagram on wide screens, stacked below that. */
 @media (min-width: 62rem) {
-  .deck[data-mode='slides'] .slide-body[data-visual='true'] {
+  .deck[data-mode='slides'] .slide-body[data-visual='true']:not([data-layout='stacked']) {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   }
 }
