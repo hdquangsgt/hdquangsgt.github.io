@@ -1,0 +1,226 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'AI Delivery Simulator';
+const description =
+  'Change how fast AI writes code, how much review time your team has, and which practices you use, and see what happens to lead time, review queues and escaped defects in a simulated team.';
+---
+
+<BaseLayout title={title} description={description} alternates={{ en: '/demos/ai-delivery-simulator/' }}>
+  <article class="sim">
+    <p class="kicker"><a href="/blog/the-new-bottlenecks-of-ai-part-2/">From the article: The New Bottlenecks of AI, Part 2</a></p>
+    <h1>AI Delivery Simulator</h1>
+    <p class="lede">
+      A team of eight engineers who write and review their own code. Make AI write code faster, change the team's review
+      capacity, switch practices on and off, and see where the work waits. Every run is reproducible, and every
+      assumption is listed in the <a href="https://github.com/hdquangsgt/hdquangsgt.github.io/tree/main/demos/ai-delivery">source</a>.
+    </p>
+
+    <div class="callout">
+      <strong>This is a model, not a measurement.</strong> It shows what follows from its assumptions: review takes about
+      9% of the time it takes to write a feature, reviewers catch less in large changes, and escaped defects become
+      incidents that take engineers away from new work. Use it to reason about your own team, not as a forecast.
+    </div>
+
+    <form id="controls" class="controls">
+      <fieldset>
+        <legend>Your team</legend>
+        <label>AI writes code <output id="o-speed">4</output>× faster
+          <input type="range" id="speed" min="1" max="6" step="0.5" value="4" /></label>
+        <label>Review time per engineer: <output id="o-share">20</output>% of the day
+          <input type="range" id="share" min="10" max="35" step="1" value="20" /></label>
+        <label>Reviewers read <output id="o-rate">200</output> lines an hour
+          <input type="range" id="rate" min="100" max="400" step="25" value="200" /></label>
+        <label>AI writes <output id="o-lines">0</output>% more lines per feature
+          <input type="range" id="lines" min="0" max="50" step="5" value="0" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Practices</legend>
+        <label class="check"><input type="checkbox" id="wip" checked /> Cap open changes at <output id="o-cap">8</output></label>
+        <input type="range" id="cap" min="4" max="20" step="1" value="8" aria-label="Open change cap" />
+        <label class="check"><input type="checkbox" id="routing" checked /> Risk routing (light review for low risk, deep for high)</label>
+        <label class="check"><input type="checkbox" id="evidence" checked /> Evidence pack with every change</label>
+        <label class="check"><input type="checkbox" id="aiPre" checked /> AI pre-review before a person looks</label>
+        <label class="check"><input type="checkbox" id="small" /> Split features into changes of at most 200 lines</label>
+      </fieldset>
+    </form>
+
+    <p class="sim-status" id="status" aria-live="polite"></p>
+
+    <div class="table-wrap">
+      <table id="results">
+        <thead>
+          <tr><th scope="col">Metric</th><th scope="col">Pre-AI team</th><th scope="col">AI, nothing else changed</th><th scope="col">AI + your practices</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <h2>Median lead time as AI gets faster</h2>
+    <p class="note">Same team and practices, with only the AI speedup varying. Each point is the mean of 10 runs.</p>
+    <figure class="chart">
+      <svg id="chart" viewBox="0 0 640 280" role="img" aria-labelledby="chart-title">
+        <title id="chart-title">Median lead time by AI speedup, with and without your practices</title>
+      </svg>
+      <figcaption>
+        <span class="key a"></span> AI, nothing else changed
+        <span class="key b"></span> AI + your practices
+      </figcaption>
+    </figure>
+
+    <h2>What the model assumes</h2>
+    <ul class="assumptions">
+      <li>Engineers write a feature in about 24 hours without AI (log-normal spread); the AI speedup divides that time.</li>
+      <li>A feature changes about 250 lines. Defects: 8 per 1,000 lines; tests and static analysis catch 45%.</li>
+      <li>A review costs 1 hour of context plus 1 hour per 200 lines; reviewers catch 60% of the remaining defects in a change of 200 lines or less, and less in larger ones.</li>
+      <li>Reviews that waited more than two working days are rushed: 30% faster, 20% less effective.</li>
+      <li>30% of escaped defects become incidents that cost 4, 8 or 24 engineer hours depending on risk.</li>
+      <li>Evidence pack: halves the context cost, +10% catch rate. Risk routing: low risk 0.4× time and 0.7× catch, high risk 1.6× time and 1.3× catch. AI pre-review: catches 30% of defects, with 0.5 false alarms per change.</li>
+    </ul>
+  </article>
+</BaseLayout>
+
+<script>
+  import { simulateMany } from '../../../demos/ai-delivery/sim/engine.mjs';
+
+  const SEEDS = 10;
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const ids = ['speed', 'share', 'rate', 'lines', 'cap', 'wip', 'routing', 'evidence', 'aiPre', 'small'];
+
+  function readTeam() {
+    return {
+      reviewShare: Number($('share').value) / 100,
+      reviewLinesPerHour: Number($('rate').value),
+      linesFactor: 1 + Number($('lines').value) / 100,
+    };
+  }
+
+  function readPractices() {
+    return {
+      wipCap: $('wip').checked ? Number($('cap').value) : null,
+      riskRouting: $('routing').checked,
+      evidencePack: $('evidence').checked,
+      aiPreReview: $('aiPre').checked,
+      maxChangeLines: $('small').checked ? 200 : null,
+    };
+  }
+
+  type Stat = { mean: number; min: number; max: number };
+  type Summary = {
+    featuresPerWeek: Stat;
+    leadTimeDaysP50: Stat;
+    leadTimeDaysP90: Stat;
+    reviewWaitHoursP50: Stat;
+    openChangesAtEnd: Stat;
+    escapedPerFeature: Stat;
+    incidentsPerWeek: Stat;
+    timeShare: Record<string, number>;
+  };
+  const sim = (overrides: object): Summary => simulateMany(overrides, SEEDS) as unknown as Summary;
+  const rows: [string, (s: Summary) => string][] = [
+    ['Features delivered per week', (s) => s.featuresPerWeek.mean.toFixed(1)],
+    ['Median lead time (days)', (s) => s.leadTimeDaysP50.mean.toFixed(1)],
+    ['90th percentile lead time (days)', (s) => s.leadTimeDaysP90.mean.toFixed(1)],
+    ['Median wait for first review (hours)', (s) => s.reviewWaitHoursP50.mean.toFixed(1)],
+    ['Changes still open at the end', (s) => s.openChangesAtEnd.mean.toFixed(0)],
+    ['Escaped defects per feature', (s) => s.escapedPerFeature.mean.toFixed(2)],
+    ['Incidents per week', (s) => s.incidentsPerWeek.mean.toFixed(1)],
+    ['Engineer time on incidents', (s) => `${Math.round(s.timeShare.incident * 100)}%`],
+  ];
+
+  function drawChart(team: object, practices: object) {
+    const svg = document.getElementById('chart')!;
+    const speeds = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6];
+    const a = speeds.map((s) => sim({ ...team, aiSpeedup: s }).leadTimeDaysP50.mean);
+    const b = speeds.map((s) => sim({ ...team, ...practices, aiSpeedup: s }).leadTimeDaysP50.mean);
+    const max = Math.max(10, Math.ceil(Math.max(...a, ...b) / 5) * 5);
+    const X = (s: number) => 50 + ((s - 1) / 5) * 570;
+    const Y = (v: number) => 240 - (v / max) * 220;
+    let out = '<title id="chart-title">Median lead time by AI speedup, with and without your practices</title>';
+    for (let t = 0; t <= max; t += max / 5) {
+      out += `<line class="grid" x1="50" x2="620" y1="${Y(t)}" y2="${Y(t)}"/><text class="tick" x="42" y="${Y(t) + 4}" text-anchor="end">${t}</text>`;
+    }
+    for (const s of speeds.filter((s) => Number.isInteger(s))) {
+      out += `<text class="tick" x="${X(s)}" y="262" text-anchor="middle">${s}×</text>`;
+    }
+    const line = (vals: number[], cls: string, label: string) =>
+      `<path class="line ${cls}" d="${vals.map((v, i) => `${i ? 'L' : 'M'}${X(speeds[i])} ${Y(v)}`).join(' ')}"/>` +
+      vals
+        .map((v, i) => `<circle class="dot ${cls}" cx="${X(speeds[i])}" cy="${Y(v)}" r="4"><title>${label}, ${speeds[i]}×: ${v.toFixed(1)} days</title></circle>`)
+        .join('');
+    out += line(a, 'a', 'AI, nothing else changed') + line(b, 'b', 'AI + your practices');
+    svg.innerHTML = out;
+  }
+
+  let pending = 0;
+  function run() {
+    for (const id of ['speed', 'share', 'rate', 'lines', 'cap']) {
+      document.getElementById(`o-${id}`)!.textContent = $(id).value;
+    }
+    const status = document.getElementById('status')!;
+    status.textContent = 'Running…';
+    const ticket = ++pending;
+    // Let the browser paint the status first; the runs take a few hundred milliseconds.
+    setTimeout(() => {
+      if (ticket !== pending) return;
+      const team = readTeam();
+      const practices = readPractices();
+      const speed = Number($('speed').value);
+      const pre = sim({ ...team, aiSpeedup: 1 });
+      const ai = sim({ ...team, aiSpeedup: speed });
+      const yours = sim({ ...team, ...practices, aiSpeedup: speed });
+      document.querySelector('#results tbody')!.innerHTML = rows
+        .map(([label, f]) => `<tr><th scope="row">${label}</th><td>${f(pre)}</td><td>${f(ai)}</td><td>${f(yours)}</td></tr>`)
+        .join('');
+      drawChart(team, practices);
+      status.textContent = `Simulated 120 working days, ${SEEDS} runs per column.`;
+    }, 30);
+  }
+
+  for (const id of ids) $(id).addEventListener('input', run);
+  run();
+</script>
+
+<style>
+  .sim .kicker { font-size: var(--text-sm, 0.875rem); margin-bottom: var(--space-2); }
+  .sim .lede { color: var(--color-text-muted); }
+  .sim .callout { border-left: 3px solid var(--color-accent); background: var(--color-surface); padding: var(--space-3); border-radius: var(--radius); margin: var(--space-4) 0; }
+  .controls { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin: var(--space-4) 0; }
+  .controls fieldset { border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-3); margin: 0; }
+  .controls legend { font-weight: 700; padding: 0 var(--space-1); }
+  .controls label { display: block; margin-bottom: var(--space-3); font-size: 0.95rem; }
+  .controls label.check { margin-bottom: var(--space-2); }
+  .controls input[type='range'] { display: block; width: 100%; margin-top: var(--space-1); accent-color: var(--color-accent); }
+  .controls input[type='checkbox'] { accent-color: var(--color-accent); margin-right: var(--space-1); }
+  .controls output { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .sim-status { color: var(--color-text-muted); font-size: 0.875rem; min-height: 1.5em; }
+  .table-wrap { overflow-x: auto; }
+  #results { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  /* Rows are rendered by the script, so these rules must be global to reach them. */
+  #results :global(th),
+  #results :global(td) { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-border); text-align: right; vertical-align: top; }
+  #results :global(th[scope='row']),
+  #results :global(thead th:first-child) { text-align: left; font-weight: 400; }
+  #results :global(thead th) { font-weight: 600; background: var(--color-surface); }
+  #results :global(td:last-child) { font-weight: 700; }
+  .note { color: var(--color-text-muted); font-size: 0.9rem; }
+  .chart svg { width: 100%; height: auto; }
+  .chart :global(.grid) { stroke: var(--color-border); }
+  .chart :global(.tick) { fill: var(--color-text-muted); font-size: 12px; }
+  .chart :global(.line) { fill: none; stroke-width: 2; }
+  .chart :global(.dot) { stroke: var(--color-bg); stroke-width: 2; }
+  .chart :global(.a) { stroke: #a85f00; }
+  .chart :global(circle.a) { fill: #a85f00; }
+  .chart :global(.b) { stroke: #0a8058; }
+  .chart :global(path.b) { stroke-dasharray: 2 3; }
+  .chart :global(circle.b) { fill: #0a8058; }
+  :global(:root[data-theme='dark']) .chart :global(.a) { stroke: #c4842a; }
+  :global(:root[data-theme='dark']) .chart :global(circle.a) { fill: #c4842a; }
+  :global(:root[data-theme='dark']) .chart :global(.b) { stroke: #24a374; }
+  :global(:root[data-theme='dark']) .chart :global(circle.b) { fill: #24a374; }
+  .chart :global(circle.dot) { stroke: var(--color-bg); }
+  figcaption { font-size: 0.875rem; color: var(--color-text-muted); display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+  .key { display: inline-block; width: 1.5rem; height: 0; border-top: 2px solid #a85f00; vertical-align: middle; margin-right: var(--space-1); }
+  .key.b { border-top: 2px dotted #0a8058; }
+  .assumptions { font-size: 0.95rem; }
+</style>

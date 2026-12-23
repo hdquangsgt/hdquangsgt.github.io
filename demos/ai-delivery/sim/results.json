@@ -1,0 +1,2660 @@
+{
+  "generatedAt": "2026-10-25T06:23:56.927Z",
+  "seeds": 20,
+  "defaults": {
+    "seed": 1,
+    "days": 120,
+    "warmupDays": 20,
+    "hoursPerDay": 8,
+    "engineers": 8,
+    "aiSpeedup": 1,
+    "authorHoursMedian": 24,
+    "authorHoursSigma": 0.6,
+    "linesMedian": 250,
+    "linesFactor": 1,
+    "linesSigma": 0.7,
+    "tierMix": [
+      0.5,
+      0.35,
+      0.15
+    ],
+    "defectsPerKloc": 8,
+    "gateCatch": 0.45,
+    "reworkHoursPerDefect": 1,
+    "reviewShare": 0.2,
+    "reviewContextHours": 1,
+    "reviewLinesPerHour": 200,
+    "reviewCatch": 0.6,
+    "sizeThreshold": 200,
+    "rereviewFactor": 0.3,
+    "pressure": {
+      "waitHours": 16,
+      "catchFactor": 0.8,
+      "timeFactor": 0.7
+    },
+    "incidentProb": 0.3,
+    "incidentHours": [
+      4,
+      8,
+      24
+    ],
+    "incidentDelayHours": [
+      8,
+      80
+    ],
+    "maxChangeLines": null,
+    "splitOverheadHours": 0.5,
+    "wipCap": null,
+    "riskRouting": false,
+    "evidencePack": false,
+    "aiPreReview": false,
+    "aiPreCatch": 0.3,
+    "aiFalsePositives": 0.5,
+    "falsePositiveHours": 0.25
+  },
+  "sweep": {
+    "none": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 8.785,
+          "min": 8.1,
+          "max": 9.4
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.65,
+          "min": 4.125,
+          "max": 5
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.8625,
+          "min": 8.5,
+          "max": 9.875
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.95,
+          "min": 1,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.8286263750321478,
+          "min": 0.6441717791411042,
+          "max": 1.0648648648648649
+        },
+        "incidentsPerWeek": {
+          "mean": 2.2075,
+          "min": 1.3,
+          "max": 2.9
+        },
+        "timeShare": {
+          "author": 0.7911484375,
+          "review": 0.10100781250000002,
+          "rework": 0.048984375,
+          "incident": 0.058859375000000005,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 11.8525,
+          "min": 11,
+          "max": 13
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.65,
+          "min": 3.375,
+          "max": 4.125
+        },
+        "leadTimeDaysP90": {
+          "mean": 7.31875,
+          "min": 6.625,
+          "max": 8.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.65,
+          "min": 0,
+          "max": 5
+        },
+        "escapedPerFeature": {
+          "mean": 0.7774300431480113,
+          "min": 0.6846153846153846,
+          "max": 0.9313304721030042
+        },
+        "incidentsPerWeek": {
+          "mean": 2.8774999999999995,
+          "min": 2.2,
+          "max": 3.65
+        },
+        "timeShare": {
+          "author": 0.72621875,
+          "review": 0.13405468750000002,
+          "rework": 0.063953125,
+          "incident": 0.0757734375,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 14.41,
+          "min": 13.45,
+          "max": 15.4
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.3125,
+          "min": 3,
+          "max": 3.625
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.7125,
+          "min": 6,
+          "max": 7.875
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.5,
+          "min": 1,
+          "max": 5
+        },
+        "escapedPerFeature": {
+          "mean": 0.8045638068251819,
+          "min": 0.6288659793814433,
+          "max": 0.9261992619926199
+        },
+        "incidentsPerWeek": {
+          "mean": 3.3299999999999996,
+          "min": 2.55,
+          "max": 4.05
+        },
+        "timeShare": {
+          "author": 0.6726562500000001,
+          "review": 0.1628359375,
+          "rework": 0.0766015625,
+          "incident": 0.08790624999999999,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 18.427500000000002,
+          "min": 17.7,
+          "max": 19.3
+        },
+        "leadTimeDaysP50": {
+          "mean": 5.63125,
+          "min": 4.875,
+          "max": 6.25
+        },
+        "leadTimeDaysP90": {
+          "mean": 9.25625,
+          "min": 8.375,
+          "max": 10.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 14.15,
+          "min": 10,
+          "max": 19
+        },
+        "openChangesAtEnd": {
+          "mean": 16.95,
+          "min": 10,
+          "max": 30
+        },
+        "escapedPerFeature": {
+          "mean": 0.8582721988676987,
+          "min": 0.7722513089005235,
+          "max": 0.9578947368421052
+        },
+        "incidentsPerWeek": {
+          "mean": 4.815,
+          "min": 4.4,
+          "max": 5.45
+        },
+        "timeShare": {
+          "author": 0.5807265625,
+          "review": 0.19284375,
+          "rework": 0.09860156249999999,
+          "incident": 0.12782812500000001,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 21.584999999999997,
+          "min": 20.25,
+          "max": 23.2
+        },
+        "leadTimeDaysP50": {
+          "mean": 9.55625,
+          "min": 7.5,
+          "max": 12.625
+        },
+        "leadTimeDaysP90": {
+          "mean": 16.65625,
+          "min": 12.625,
+          "max": 22.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 46.6,
+          "min": 32,
+          "max": 68
+        },
+        "openChangesAtEnd": {
+          "mean": 50.15,
+          "min": 22,
+          "max": 83
+        },
+        "escapedPerFeature": {
+          "mean": 0.905576136672237,
+          "min": 0.8168103448275862,
+          "max": 0.9951456310679612
+        },
+        "incidentsPerWeek": {
+          "mean": 5.8374999999999995,
+          "min": 4.8,
+          "max": 6.5
+        },
+        "timeShare": {
+          "author": 0.545015625,
+          "review": 0.19162500000000002,
+          "rework": 0.11105468749999999,
+          "incident": 0.15230468749999998,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 20.979999999999997,
+          "min": 19.75,
+          "max": 21.8
+        },
+        "leadTimeDaysP50": {
+          "mean": 21.325,
+          "min": 17.625,
+          "max": 28.875
+        },
+        "leadTimeDaysP90": {
+          "mean": 38.3375,
+          "min": 32.125,
+          "max": 51
+        },
+        "reviewWaitHoursP50": {
+          "mean": 122.85,
+          "min": 98,
+          "max": 162
+        },
+        "openChangesAtEnd": {
+          "mean": 183.75,
+          "min": 147,
+          "max": 238
+        },
+        "escapedPerFeature": {
+          "mean": 0.8931035884518463,
+          "min": 0.8256880733944955,
+          "max": 0.9879227053140096
+        },
+        "incidentsPerWeek": {
+          "mean": 5.602500000000001,
+          "min": 4.35,
+          "max": 6.55
+        },
+        "timeShare": {
+          "author": 0.5324921875,
+          "review": 0.19260156249999996,
+          "rework": 0.13367187499999997,
+          "incident": 0.141234375,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 20.722500000000004,
+          "min": 20.1,
+          "max": 21.95
+        },
+        "leadTimeDaysP50": {
+          "mean": 27.9625,
+          "min": 21.75,
+          "max": 31
+        },
+        "leadTimeDaysP90": {
+          "mean": 48.8125,
+          "min": 39.5,
+          "max": 55.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 168.15,
+          "min": 124,
+          "max": 200
+        },
+        "openChangesAtEnd": {
+          "mean": 279.65,
+          "min": 225,
+          "max": 307
+        },
+        "escapedPerFeature": {
+          "mean": 0.878366862522635,
+          "min": 0.7910798122065728,
+          "max": 0.9468599033816425
+        },
+        "incidentsPerWeek": {
+          "mean": 5.465,
+          "min": 4.5,
+          "max": 6.25
+        },
+        "timeShare": {
+          "author": 0.522375,
+          "review": 0.192859375,
+          "rework": 0.14571093750000003,
+          "incident": 0.1390546875,
+          "idle": 0
+        }
+      }
+    ],
+    "wip": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 8.785,
+          "min": 8.1,
+          "max": 9.4
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.65,
+          "min": 4.125,
+          "max": 5
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.8625,
+          "min": 8.5,
+          "max": 9.875
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.95,
+          "min": 1,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.8286263750321478,
+          "min": 0.6441717791411042,
+          "max": 1.0648648648648649
+        },
+        "incidentsPerWeek": {
+          "mean": 2.2075,
+          "min": 1.3,
+          "max": 2.9
+        },
+        "timeShare": {
+          "author": 0.7911484375,
+          "review": 0.10100781250000002,
+          "rework": 0.048984375,
+          "incident": 0.058859375000000005,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 11.8475,
+          "min": 11,
+          "max": 13
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.66875,
+          "min": 3.375,
+          "max": 4.125
+        },
+        "leadTimeDaysP90": {
+          "mean": 7.3,
+          "min": 6.625,
+          "max": 8.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.5,
+          "min": 0,
+          "max": 5
+        },
+        "escapedPerFeature": {
+          "mean": 0.7707488026520605,
+          "min": 0.6846153846153846,
+          "max": 0.8727272727272727
+        },
+        "incidentsPerWeek": {
+          "mean": 2.8774999999999995,
+          "min": 2.2,
+          "max": 3.65
+        },
+        "timeShare": {
+          "author": 0.72603125,
+          "review": 0.13369531250000002,
+          "rework": 0.06367187499999999,
+          "incident": 0.0766015625,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 14.405000000000001,
+          "min": 13.45,
+          "max": 15.2
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.2375,
+          "min": 3,
+          "max": 3.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.41875,
+          "min": 6,
+          "max": 7
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.8,
+          "min": 1,
+          "max": 7
+        },
+        "escapedPerFeature": {
+          "mean": 0.8170133065819044,
+          "min": 0.7448275862068966,
+          "max": 0.9300699300699301
+        },
+        "incidentsPerWeek": {
+          "mean": 3.4425000000000012,
+          "min": 2.65,
+          "max": 4
+        },
+        "timeShare": {
+          "author": 0.6724921875000002,
+          "review": 0.16340625000000003,
+          "rework": 0.0774296875,
+          "incident": 0.086640625,
+          "idle": 0.00003125
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 18.38,
+          "min": 17,
+          "max": 19.2
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.86875,
+          "min": 2.625,
+          "max": 3
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.8125,
+          "min": 5.375,
+          "max": 6.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 5.9,
+          "min": 4,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.8096152202498494,
+          "min": 0.7066666666666667,
+          "max": 0.9325842696629213
+        },
+        "incidentsPerWeek": {
+          "mean": 4.5225,
+          "min": 3.5,
+          "max": 5.4
+        },
+        "timeShare": {
+          "author": 0.5731015625000001,
+          "review": 0.2086484375,
+          "rework": 0.09887499999999999,
+          "incident": 0.11910156250000001,
+          "idle": 0.00027343749999999997
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 21.305,
+          "min": 19.6,
+          "max": 22.65
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.61875,
+          "min": 2.5,
+          "max": 2.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.325,
+          "min": 4.625,
+          "max": 6.125
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 6.6,
+          "min": 5,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.8071784658359332,
+          "min": 0.7111111111111111,
+          "max": 1.0510204081632653
+        },
+        "incidentsPerWeek": {
+          "mean": 5.140000000000001,
+          "min": 4.15,
+          "max": 6.8
+        },
+        "timeShare": {
+          "author": 0.5098203124999999,
+          "review": 0.24217187500000006,
+          "rework": 0.11525,
+          "incident": 0.13218750000000004,
+          "idle": 0.0005703125
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 23.3375,
+          "min": 22.2,
+          "max": 24.55
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.38125,
+          "min": 2.25,
+          "max": 2.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.86875,
+          "min": 4.5,
+          "max": 5.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0.05,
+          "min": 0,
+          "max": 1
+        },
+        "openChangesAtEnd": {
+          "mean": 7.3,
+          "min": 5,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.8014460566616645,
+          "min": 0.7406639004149378,
+          "max": 0.8986486486486487
+        },
+        "incidentsPerWeek": {
+          "mean": 5.549999999999999,
+          "min": 4.75,
+          "max": 6.45
+        },
+        "timeShare": {
+          "author": 0.4567734375,
+          "review": 0.26548437500000005,
+          "rework": 0.12730468749999996,
+          "incident": 0.1495859375,
+          "idle": 0.0008515625000000001
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 25.045,
+          "min": 24.15,
+          "max": 26.1
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.1875,
+          "min": 2.125,
+          "max": 2.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.56875,
+          "min": 4.25,
+          "max": 5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0.1,
+          "min": 0,
+          "max": 1
+        },
+        "openChangesAtEnd": {
+          "mean": 7.1,
+          "min": 5,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.7797702612027307,
+          "min": 0.6947162426614482,
+          "max": 0.8522954091816367
+        },
+        "incidentsPerWeek": {
+          "mean": 6.01,
+          "min": 5.25,
+          "max": 6.75
+        },
+        "timeShare": {
+          "author": 0.41482812499999994,
+          "review": 0.2838359375,
+          "rework": 0.13614062500000002,
+          "incident": 0.16410156250000002,
+          "idle": 0.00109375
+        }
+      }
+    ],
+    "routing": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 9.1375,
+          "min": 8.1,
+          "max": 9.85
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.15625,
+          "min": 3.75,
+          "max": 4.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.51875,
+          "min": 7.375,
+          "max": 10.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.2,
+          "min": 0,
+          "max": 3
+        },
+        "escapedPerFeature": {
+          "mean": 0.8240422062099159,
+          "min": 0.6685082872928176,
+          "max": 0.9132947976878613
+        },
+        "incidentsPerWeek": {
+          "mean": 2.2725,
+          "min": 1.6,
+          "max": 3
+        },
+        "timeShare": {
+          "author": 0.8276093750000003,
+          "review": 0.0748046875,
+          "rework": 0.04955468750000001,
+          "incident": 0.04803124999999999,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 12.364999999999998,
+          "min": 11.6,
+          "max": 12.85
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.18125,
+          "min": 3,
+          "max": 3.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.65625,
+          "min": 6,
+          "max": 7.75
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.75,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.8142358675894377,
+          "min": 0.6530612244897959,
+          "max": 0.9541666666666667
+        },
+        "incidentsPerWeek": {
+          "mean": 2.8875,
+          "min": 2,
+          "max": 3.55
+        },
+        "timeShare": {
+          "author": 0.7637421874999999,
+          "review": 0.10272656250000001,
+          "rework": 0.06764843750000002,
+          "incident": 0.06588281250000001,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 15.427499999999998,
+          "min": 14.5,
+          "max": 16.25
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.70625,
+          "min": 2.5,
+          "max": 3
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.5625,
+          "min": 5,
+          "max": 6.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.1,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.7995683363792034,
+          "min": 0.7012578616352201,
+          "max": 0.8993506493506493
+        },
+        "incidentsPerWeek": {
+          "mean": 3.5475000000000003,
+          "min": 3,
+          "max": 4.2
+        },
+        "timeShare": {
+          "author": 0.713953125,
+          "review": 0.12648437499999995,
+          "rework": 0.082421875,
+          "incident": 0.07714062499999999,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 19.94,
+          "min": 18.75,
+          "max": 21.2
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.19375,
+          "min": 2,
+          "max": 2.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.73125,
+          "min": 4,
+          "max": 5.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 4.55,
+          "min": 1,
+          "max": 11
+        },
+        "escapedPerFeature": {
+          "mean": 0.8243951864775356,
+          "min": 0.6977329974811083,
+          "max": 0.935
+        },
+        "incidentsPerWeek": {
+          "mean": 4.887500000000001,
+          "min": 3.95,
+          "max": 5.4
+        },
+        "timeShare": {
+          "author": 0.6246171875,
+          "review": 0.16184374999999998,
+          "rework": 0.106453125,
+          "incident": 0.10708593750000002,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 23.345,
+          "min": 22.3,
+          "max": 24.4
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.76875,
+          "min": 2,
+          "max": 3.625
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.75,
+          "min": 4.375,
+          "max": 7
+        },
+        "reviewWaitHoursP50": {
+          "mean": 2.4,
+          "min": 0,
+          "max": 9
+        },
+        "openChangesAtEnd": {
+          "mean": 9.4,
+          "min": 2,
+          "max": 18
+        },
+        "escapedPerFeature": {
+          "mean": 0.8244577930127317,
+          "min": 0.7397540983606558,
+          "max": 0.922077922077922
+        },
+        "incidentsPerWeek": {
+          "mean": 5.66,
+          "min": 4.8,
+          "max": 6.75
+        },
+        "timeShare": {
+          "author": 0.5576640625,
+          "review": 0.18787500000000001,
+          "rework": 0.1257265625,
+          "incident": 0.128734375,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 26.172500000000003,
+          "min": 25.05,
+          "max": 27.55
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.6125,
+          "min": 3.75,
+          "max": 5.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.35,
+          "min": 7.125,
+          "max": 10.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 16.8,
+          "min": 11,
+          "max": 21
+        },
+        "openChangesAtEnd": {
+          "mean": 22.15,
+          "min": 13,
+          "max": 31
+        },
+        "escapedPerFeature": {
+          "mean": 0.8860884037800563,
+          "min": 0.8257713248638838,
+          "max": 0.9497098646034816
+        },
+        "incidentsPerWeek": {
+          "mean": 6.915000000000001,
+          "min": 6.4,
+          "max": 7.95
+        },
+        "timeShare": {
+          "author": 0.5098515625,
+          "review": 0.19229687499999998,
+          "rework": 0.13682031249999999,
+          "incident": 0.16103125,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 28.607499999999998,
+          "min": 26.45,
+          "max": 29.85
+        },
+        "leadTimeDaysP50": {
+          "mean": 6.30625,
+          "min": 4.625,
+          "max": 10.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 11.5,
+          "min": 8.625,
+          "max": 20.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 29.6,
+          "min": 19,
+          "max": 55
+        },
+        "openChangesAtEnd": {
+          "mean": 40.4,
+          "min": 22,
+          "max": 89
+        },
+        "escapedPerFeature": {
+          "mean": 0.9084008643431256,
+          "min": 0.7951807228915663,
+          "max": 1.0455373406193078
+        },
+        "incidentsPerWeek": {
+          "mean": 7.8549999999999995,
+          "min": 6.65,
+          "max": 8.9
+        },
+        "timeShare": {
+          "author": 0.4800000000000001,
+          "review": 0.19147656249999995,
+          "rework": 0.1445,
+          "incident": 0.1840234375,
+          "idle": 0
+        }
+      }
+    ],
+    "aiPre": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 8.772499999999999,
+          "min": 8.15,
+          "max": 9.45
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.6875,
+          "min": 4.375,
+          "max": 5.25
+        },
+        "leadTimeDaysP90": {
+          "mean": 9.2375,
+          "min": 8,
+          "max": 10.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.45,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.5756174713107491,
+          "min": 0.4659090909090909,
+          "max": 0.7017543859649122
+        },
+        "incidentsPerWeek": {
+          "mean": 1.5400000000000003,
+          "min": 0.95,
+          "max": 1.95
+        },
+        "timeShare": {
+          "author": 0.7933671875,
+          "review": 0.09732812500000002,
+          "rework": 0.066015625,
+          "incident": 0.0432890625,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 11.78,
+          "min": 11,
+          "max": 12.6
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.68125,
+          "min": 3.5,
+          "max": 4
+        },
+        "leadTimeDaysP90": {
+          "mean": 7.2875,
+          "min": 6.125,
+          "max": 7.875
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.35,
+          "min": 2,
+          "max": 5
+        },
+        "escapedPerFeature": {
+          "mean": 0.5610473015027952,
+          "min": 0.48034934497816595,
+          "max": 0.6863636363636364
+        },
+        "incidentsPerWeek": {
+          "mean": 2,
+          "min": 1.7,
+          "max": 2.5
+        },
+        "timeShare": {
+          "author": 0.7298046874999998,
+          "review": 0.12930468750000002,
+          "rework": 0.08745312499999999,
+          "incident": 0.053437500000000006,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 14.530000000000001,
+          "min": 13.75,
+          "max": 15.1
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.30625,
+          "min": 3.125,
+          "max": 3.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.46875,
+          "min": 5.875,
+          "max": 7.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.65,
+          "min": 2,
+          "max": 6
+        },
+        "escapedPerFeature": {
+          "mean": 0.566533505346479,
+          "min": 0.48494983277591974,
+          "max": 0.6801346801346801
+        },
+        "incidentsPerWeek": {
+          "mean": 2.355,
+          "min": 1.3,
+          "max": 3.05
+        },
+        "timeShare": {
+          "author": 0.6708359375000001,
+          "review": 0.1585,
+          "rework": 0.10867968750000001,
+          "incident": 0.061984374999999994,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 18.612499999999994,
+          "min": 17.7,
+          "max": 19.75
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.90625,
+          "min": 3.75,
+          "max": 5.625
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.21875,
+          "min": 6.875,
+          "max": 9.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 9.8,
+          "min": 1,
+          "max": 15
+        },
+        "openChangesAtEnd": {
+          "mean": 13.75,
+          "min": 7,
+          "max": 19
+        },
+        "escapedPerFeature": {
+          "mean": 0.5774769955599195,
+          "min": 0.4693333333333333,
+          "max": 0.6581920903954802
+        },
+        "incidentsPerWeek": {
+          "mean": 3.2049999999999996,
+          "min": 2.35,
+          "max": 3.85
+        },
+        "timeShare": {
+          "author": 0.5832031250000002,
+          "review": 0.19450781249999996,
+          "rework": 0.13524218749999997,
+          "incident": 0.087046875,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 22.13,
+          "min": 20.7,
+          "max": 22.75
+        },
+        "leadTimeDaysP50": {
+          "mean": 6.81875,
+          "min": 5.75,
+          "max": 9.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 11.49375,
+          "min": 9,
+          "max": 16.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 28,
+          "min": 22,
+          "max": 49
+        },
+        "openChangesAtEnd": {
+          "mean": 29.9,
+          "min": 22,
+          "max": 44
+        },
+        "escapedPerFeature": {
+          "mean": 0.6541025432022267,
+          "min": 0.5342465753424658,
+          "max": 0.8032407407407407
+        },
+        "incidentsPerWeek": {
+          "mean": 4.33,
+          "min": 3.35,
+          "max": 5.7
+        },
+        "timeShare": {
+          "author": 0.5374843750000002,
+          "review": 0.1942109375,
+          "rework": 0.16014062500000004,
+          "incident": 0.10816406250000002,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 22.380000000000003,
+          "min": 21.1,
+          "max": 23.55
+        },
+        "leadTimeDaysP50": {
+          "mean": 14.6125,
+          "min": 11.625,
+          "max": 16.875
+        },
+        "leadTimeDaysP90": {
+          "mean": 26.225,
+          "min": 20.375,
+          "max": 31.25
+        },
+        "reviewWaitHoursP50": {
+          "mean": 84.5,
+          "min": 66,
+          "max": 112
+        },
+        "openChangesAtEnd": {
+          "mean": 111.5,
+          "min": 75,
+          "max": 139
+        },
+        "escapedPerFeature": {
+          "mean": 0.6362916330211053,
+          "min": 0.5446428571428571,
+          "max": 0.8009478672985783
+        },
+        "incidentsPerWeek": {
+          "mean": 4.21,
+          "min": 3.55,
+          "max": 5.2
+        },
+        "timeShare": {
+          "author": 0.51246875,
+          "review": 0.1937578125,
+          "rework": 0.18332812499999998,
+          "incident": 0.11044531249999998,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 22.347500000000004,
+          "min": 21,
+          "max": 23.65
+        },
+        "leadTimeDaysP50": {
+          "mean": 20.75,
+          "min": 17.625,
+          "max": 24.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 34.2625,
+          "min": 29.375,
+          "max": 40.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 124.6,
+          "min": 100,
+          "max": 154
+        },
+        "openChangesAtEnd": {
+          "mean": 201.95,
+          "min": 162,
+          "max": 245
+        },
+        "escapedPerFeature": {
+          "mean": 0.6170716784828211,
+          "min": 0.5433403805496829,
+          "max": 0.7676056338028169
+        },
+        "incidentsPerWeek": {
+          "mean": 4.177499999999999,
+          "min": 3.3,
+          "max": 5.4
+        },
+        "timeShare": {
+          "author": 0.4937109375000001,
+          "review": 0.194,
+          "rework": 0.20685156249999997,
+          "incident": 0.1054375,
+          "idle": 0
+        }
+      }
+    ],
+    "small": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 8.4525,
+          "min": 7.75,
+          "max": 8.85
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.29375,
+          "min": 4,
+          "max": 4.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.3875,
+          "min": 7.5,
+          "max": 9.75
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.2,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.47409596630497985,
+          "min": 0.3333333333333333,
+          "max": 0.6037735849056604
+        },
+        "incidentsPerWeek": {
+          "mean": 1.2025000000000001,
+          "min": 0.65,
+          "max": 1.6
+        },
+        "timeShare": {
+          "author": 0.7854609374999999,
+          "review": 0.12813281250000003,
+          "rework": 0.05659375,
+          "incident": 0.0298125,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 11.52,
+          "min": 10.9,
+          "max": 12.3
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.38125,
+          "min": 3,
+          "max": 3.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.63125,
+          "min": 6.125,
+          "max": 7.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.95,
+          "min": 0,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.4694902486866181,
+          "min": 0.3770491803278688,
+          "max": 0.5540540540540541
+        },
+        "incidentsPerWeek": {
+          "mean": 1.5300000000000002,
+          "min": 0.8,
+          "max": 2.15
+        },
+        "timeShare": {
+          "author": 0.717125,
+          "review": 0.171125,
+          "rework": 0.0715703125,
+          "incident": 0.0401796875,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 13.714999999999998,
+          "min": 12.8,
+          "max": 14.55
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.5125,
+          "min": 3.875,
+          "max": 5.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 7.58125,
+          "min": 6.75,
+          "max": 8.625
+        },
+        "reviewWaitHoursP50": {
+          "mean": 7.05,
+          "min": 1,
+          "max": 14
+        },
+        "openChangesAtEnd": {
+          "mean": 13.35,
+          "min": 1,
+          "max": 42
+        },
+        "escapedPerFeature": {
+          "mean": 0.5114242090338557,
+          "min": 0.4375,
+          "max": 0.5888888888888889
+        },
+        "incidentsPerWeek": {
+          "mean": 2.1075,
+          "min": 1.65,
+          "max": 2.75
+        },
+        "timeShare": {
+          "author": 0.6632734374999999,
+          "review": 0.19493749999999999,
+          "rework": 0.0881875,
+          "incident": 0.0536015625,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 18.285,
+          "min": 17.15,
+          "max": 19.55
+        },
+        "leadTimeDaysP50": {
+          "mean": 5.94375,
+          "min": 5.375,
+          "max": 6.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 9.11875,
+          "min": 7.625,
+          "max": 11.125
+        },
+        "reviewWaitHoursP50": {
+          "mean": 20.35,
+          "min": 18,
+          "max": 28
+        },
+        "openChangesAtEnd": {
+          "mean": 29.85,
+          "min": 14,
+          "max": 47
+        },
+        "escapedPerFeature": {
+          "mean": 0.6187004287307349,
+          "min": 0.5158730158730159,
+          "max": 0.6876712328767123
+        },
+        "incidentsPerWeek": {
+          "mean": 3.3775,
+          "min": 2.6,
+          "max": 4.3
+        },
+        "timeShare": {
+          "author": 0.6077343750000002,
+          "review": 0.195515625,
+          "rework": 0.11171874999999998,
+          "incident": 0.08503125,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 20.150000000000006,
+          "min": 18.1,
+          "max": 21.7
+        },
+        "leadTimeDaysP50": {
+          "mean": 10.8,
+          "min": 6.25,
+          "max": 19.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 19.68125,
+          "min": 9.125,
+          "max": 31.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 53.9,
+          "min": 24,
+          "max": 98
+        },
+        "openChangesAtEnd": {
+          "mean": 132.85,
+          "min": 32,
+          "max": 233
+        },
+        "escapedPerFeature": {
+          "mean": 0.6720920018632827,
+          "min": 0.5817307692307693,
+          "max": 0.7900552486187845
+        },
+        "incidentsPerWeek": {
+          "mean": 4.014999999999999,
+          "min": 2.9,
+          "max": 4.5
+        },
+        "timeShare": {
+          "author": 0.5751328125,
+          "review": 0.1948046875,
+          "rework": 0.128625,
+          "incident": 0.10143749999999999,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 19.357499999999998,
+          "min": 16.4,
+          "max": 21
+        },
+        "leadTimeDaysP50": {
+          "mean": 21.9375,
+          "min": 15.375,
+          "max": 29.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 39.6,
+          "min": 29.75,
+          "max": 50.75
+        },
+        "reviewWaitHoursP50": {
+          "mean": 121.7,
+          "min": 88,
+          "max": 154
+        },
+        "openChangesAtEnd": {
+          "mean": 351.5,
+          "min": 259,
+          "max": 438
+        },
+        "escapedPerFeature": {
+          "mean": 0.6845382188771325,
+          "min": 0.6004901960784313,
+          "max": 0.8016528925619835
+        },
+        "incidentsPerWeek": {
+          "mean": 4.105000000000001,
+          "min": 3.1,
+          "max": 4.75
+        },
+        "timeShare": {
+          "author": 0.5575390625000001,
+          "review": 0.19451562500000003,
+          "rework": 0.14404687500000005,
+          "incident": 0.10389843750000002,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 19.095,
+          "min": 15.7,
+          "max": 20.85
+        },
+        "leadTimeDaysP50": {
+          "mean": 29.4125,
+          "min": 20.75,
+          "max": 34.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 51.65625,
+          "min": 39.375,
+          "max": 61.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 168.55,
+          "min": 109,
+          "max": 203
+        },
+        "openChangesAtEnd": {
+          "mean": 540.8,
+          "min": 423,
+          "max": 639
+        },
+        "escapedPerFeature": {
+          "mean": 0.6746821673980661,
+          "min": 0.5707434052757794,
+          "max": 0.8439490445859873
+        },
+        "incidentsPerWeek": {
+          "mean": 3.75,
+          "min": 2.95,
+          "max": 4.8
+        },
+        "timeShare": {
+          "author": 0.5487265625,
+          "review": 0.1946953125,
+          "rework": 0.15839062499999995,
+          "incident": 0.09818750000000001,
+          "idle": 0
+        }
+      }
+    ],
+    "combined": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 9.1425,
+          "min": 8.55,
+          "max": 10.45
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.1625,
+          "min": 3.75,
+          "max": 4.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.4625,
+          "min": 7,
+          "max": 10.375
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.4,
+          "min": 0,
+          "max": 3
+        },
+        "escapedPerFeature": {
+          "mean": 0.5559619411598027,
+          "min": 0.450261780104712,
+          "max": 0.6978021978021978
+        },
+        "incidentsPerWeek": {
+          "mean": 1.595,
+          "min": 1.25,
+          "max": 2.25
+        },
+        "timeShare": {
+          "author": 0.8266953125000001,
+          "review": 0.07050781249999999,
+          "rework": 0.06702343750000002,
+          "incident": 0.0357734375,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 12.520000000000003,
+          "min": 11.5,
+          "max": 13.5
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.2375,
+          "min": 2.875,
+          "max": 3.625
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.35625,
+          "min": 5.5,
+          "max": 7.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.95,
+          "min": 0,
+          "max": 5
+        },
+        "escapedPerFeature": {
+          "mean": 0.5875321963329818,
+          "min": 0.4904214559386973,
+          "max": 0.6791666666666667
+        },
+        "incidentsPerWeek": {
+          "mean": 2.1625000000000005,
+          "min": 1.55,
+          "max": 2.7
+        },
+        "timeShare": {
+          "author": 0.7628124999999999,
+          "review": 0.0970078125,
+          "rework": 0.09132031249999999,
+          "incident": 0.048859375,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 15.197500000000002,
+          "min": 14.65,
+          "max": 15.9
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.73125,
+          "min": 2.5,
+          "max": 2.875
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.6375,
+          "min": 5,
+          "max": 6.125
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.2,
+          "min": 1,
+          "max": 6
+        },
+        "escapedPerFeature": {
+          "mean": 0.5889051222865064,
+          "min": 0.4551282051282051,
+          "max": 0.752542372881356
+        },
+        "incidentsPerWeek": {
+          "mean": 2.7474999999999996,
+          "min": 2,
+          "max": 3.45
+        },
+        "timeShare": {
+          "author": 0.7028281249999999,
+          "review": 0.11961718749999999,
+          "rework": 0.1131484375,
+          "incident": 0.06440625000000001,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 19.914999999999996,
+          "min": 19.2,
+          "max": 21.1
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.25,
+          "min": 2.125,
+          "max": 2.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.70625,
+          "min": 4.375,
+          "max": 5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 3.5,
+          "min": 1,
+          "max": 7
+        },
+        "escapedPerFeature": {
+          "mean": 0.5535465215236945,
+          "min": 0.46835443037974683,
+          "max": 0.6302083333333334
+        },
+        "incidentsPerWeek": {
+          "mean": 3.3950000000000005,
+          "min": 2.75,
+          "max": 4.1
+        },
+        "timeShare": {
+          "author": 0.62109375,
+          "review": 0.15541406249999995,
+          "rework": 0.1459296875,
+          "incident": 0.0775625,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 23.302500000000002,
+          "min": 22.35,
+          "max": 24.5
+        },
+        "leadTimeDaysP50": {
+          "mean": 1.99375,
+          "min": 1.875,
+          "max": 2.125
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.39375,
+          "min": 4.125,
+          "max": 4.875
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 4.3,
+          "min": 1,
+          "max": 7
+        },
+        "escapedPerFeature": {
+          "mean": 0.5647288333111936,
+          "min": 0.46794871794871795,
+          "max": 0.6391304347826087
+        },
+        "incidentsPerWeek": {
+          "mean": 3.9849999999999994,
+          "min": 3.55,
+          "max": 4.75
+        },
+        "timeShare": {
+          "author": 0.5581328125,
+          "review": 0.18202343749999997,
+          "rework": 0.16992187499999997,
+          "incident": 0.0897421875,
+          "idle": 0.0001796875
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 25.847499999999997,
+          "min": 24.9,
+          "max": 27.25
+        },
+        "leadTimeDaysP50": {
+          "mean": 1.85,
+          "min": 1.75,
+          "max": 2
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.19375,
+          "min": 3.75,
+          "max": 4.75
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 5.65,
+          "min": 3,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.5598289428424768,
+          "min": 0.44403669724770645,
+          "max": 0.6540642722117203
+        },
+        "incidentsPerWeek": {
+          "mean": 4.3575,
+          "min": 3.5,
+          "max": 5.1
+        },
+        "timeShare": {
+          "author": 0.5046171875000001,
+          "review": 0.201609375,
+          "rework": 0.1907421875,
+          "incident": 0.10260156250000001,
+          "idle": 0.00042968750000000006
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 28.1675,
+          "min": 26.8,
+          "max": 29.35
+        },
+        "leadTimeDaysP50": {
+          "mean": 1.76875,
+          "min": 1.625,
+          "max": 1.875
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.08125,
+          "min": 3.75,
+          "max": 4.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 5.75,
+          "min": 2,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.5643432927134211,
+          "min": 0.4765217391304348,
+          "max": 0.6772486772486772
+        },
+        "incidentsPerWeek": {
+          "mean": 4.727499999999999,
+          "min": 3.8,
+          "max": 5.6
+        },
+        "timeShare": {
+          "author": 0.4635000000000001,
+          "review": 0.2231328125,
+          "rework": 0.20525781249999991,
+          "incident": 0.10747656249999997,
+          "idle": 0.0006328125000000002
+        }
+      }
+    ],
+    "all": [
+      {
+        "speedup": 1,
+        "featuresPerWeek": {
+          "mean": 8.610000000000001,
+          "min": 8.05,
+          "max": 9.05
+        },
+        "leadTimeDaysP50": {
+          "mean": 4.20625,
+          "min": 3.875,
+          "max": 4.75
+        },
+        "leadTimeDaysP90": {
+          "mean": 8.26875,
+          "min": 7.5,
+          "max": 9.125
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 1.45,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.4130081820638325,
+          "min": 0.32298136645962733,
+          "max": 0.5235294117647059
+        },
+        "incidentsPerWeek": {
+          "mean": 1.075,
+          "min": 0.75,
+          "max": 1.45
+        },
+        "timeShare": {
+          "author": 0.7966875,
+          "review": 0.10194531250000001,
+          "rework": 0.0799765625,
+          "incident": 0.021390624999999996,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 1.5,
+        "featuresPerWeek": {
+          "mean": 11.662500000000001,
+          "min": 11.05,
+          "max": 12.05
+        },
+        "leadTimeDaysP50": {
+          "mean": 3.18125,
+          "min": 3,
+          "max": 3.375
+        },
+        "leadTimeDaysP90": {
+          "mean": 6.3125,
+          "min": 5.75,
+          "max": 7.125
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.15,
+          "min": 0,
+          "max": 4
+        },
+        "escapedPerFeature": {
+          "mean": 0.40360954449573255,
+          "min": 0.3235294117647059,
+          "max": 0.48695652173913045
+        },
+        "incidentsPerWeek": {
+          "mean": 1.35,
+          "min": 0.85,
+          "max": 1.75
+        },
+        "timeShare": {
+          "author": 0.7328203124999998,
+          "review": 0.135875,
+          "rework": 0.10667187499999997,
+          "incident": 0.0246328125,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 2,
+        "featuresPerWeek": {
+          "mean": 14.017500000000002,
+          "min": 13.05,
+          "max": 14.7
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.73125,
+          "min": 2.5,
+          "max": 3
+        },
+        "leadTimeDaysP90": {
+          "mean": 5.3125,
+          "min": 4.75,
+          "max": 6
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 2.85,
+          "min": 1,
+          "max": 7
+        },
+        "escapedPerFeature": {
+          "mean": 0.394801600724231,
+          "min": 0.3103448275862069,
+          "max": 0.5370370370370371
+        },
+        "incidentsPerWeek": {
+          "mean": 1.6925000000000001,
+          "min": 1.3,
+          "max": 2.15
+        },
+        "timeShare": {
+          "author": 0.6736171875,
+          "review": 0.1640859375,
+          "rework": 0.130296875,
+          "incident": 0.032,
+          "idle": 0
+        }
+      },
+      {
+        "speedup": 3,
+        "featuresPerWeek": {
+          "mean": 17.772500000000004,
+          "min": 16.75,
+          "max": 18.5
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.30625,
+          "min": 2.125,
+          "max": 2.5
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.5,
+          "min": 4,
+          "max": 5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "openChangesAtEnd": {
+          "mean": 4.15,
+          "min": 2,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.4016684538418871,
+          "min": 0.3178082191780822,
+          "max": 0.473972602739726
+        },
+        "incidentsPerWeek": {
+          "mean": 2.1525,
+          "min": 1.6,
+          "max": 2.6
+        },
+        "timeShare": {
+          "author": 0.584984375,
+          "review": 0.20872656250000002,
+          "rework": 0.1642109375,
+          "incident": 0.042,
+          "idle": 0.000078125
+        }
+      },
+      {
+        "speedup": 4,
+        "featuresPerWeek": {
+          "mean": 20.330000000000002,
+          "min": 19.45,
+          "max": 21.15
+        },
+        "leadTimeDaysP50": {
+          "mean": 2.05625,
+          "min": 2,
+          "max": 2.125
+        },
+        "leadTimeDaysP90": {
+          "mean": 4.025,
+          "min": 3.75,
+          "max": 4.5
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0.05,
+          "min": 0,
+          "max": 1
+        },
+        "openChangesAtEnd": {
+          "mean": 6.55,
+          "min": 3,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.40768629248102417,
+          "min": 0.3262411347517731,
+          "max": 0.4730077120822622
+        },
+        "incidentsPerWeek": {
+          "mean": 2.495,
+          "min": 2,
+          "max": 3.15
+        },
+        "timeShare": {
+          "author": 0.5210234375,
+          "review": 0.2415546875,
+          "rework": 0.19055468750000001,
+          "incident": 0.04681250000000001,
+          "idle": 0.00005468750000000001
+        }
+      },
+      {
+        "speedup": 5,
+        "featuresPerWeek": {
+          "mean": 22.592499999999998,
+          "min": 20.7,
+          "max": 23.5
+        },
+        "leadTimeDaysP50": {
+          "mean": 1.88125,
+          "min": 1.75,
+          "max": 2
+        },
+        "leadTimeDaysP90": {
+          "mean": 3.70625,
+          "min": 3.5,
+          "max": 4
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0.2,
+          "min": 0,
+          "max": 1
+        },
+        "openChangesAtEnd": {
+          "mean": 7.1,
+          "min": 4,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.4000467070968658,
+          "min": 0.3415730337078652,
+          "max": 0.4720357941834452
+        },
+        "incidentsPerWeek": {
+          "mean": 2.6499999999999995,
+          "min": 2.1,
+          "max": 3.5
+        },
+        "timeShare": {
+          "author": 0.47596874999999994,
+          "review": 0.264390625,
+          "rework": 0.20802343750000002,
+          "incident": 0.0514140625,
+          "idle": 0.00020312500000000002
+        }
+      },
+      {
+        "speedup": 6,
+        "featuresPerWeek": {
+          "mean": 24.322499999999998,
+          "min": 23.45,
+          "max": 25.4
+        },
+        "leadTimeDaysP50": {
+          "mean": 1.7375,
+          "min": 1.625,
+          "max": 1.875
+        },
+        "leadTimeDaysP90": {
+          "mean": 3.475,
+          "min": 3.25,
+          "max": 3.625
+        },
+        "reviewWaitHoursP50": {
+          "mean": 0.7,
+          "min": 0,
+          "max": 1
+        },
+        "openChangesAtEnd": {
+          "mean": 7.55,
+          "min": 6,
+          "max": 8
+        },
+        "escapedPerFeature": {
+          "mean": 0.39304736526375117,
+          "min": 0.32677165354330706,
+          "max": 0.4799154334038055
+        },
+        "incidentsPerWeek": {
+          "mean": 2.9650000000000003,
+          "min": 2.45,
+          "max": 3.85
+        },
+        "timeShare": {
+          "author": 0.43891406250000004,
+          "review": 0.28228906249999997,
+          "rework": 0.22182812500000004,
+          "incident": 0.05681249999999999,
+          "idle": 0.00015625000000000003
+        }
+      }
+    ]
+  },
+  "headline": {
+    "preAi": {
+      "featuresPerWeek": {
+        "mean": 8.785,
+        "min": 8.1,
+        "max": 9.4
+      },
+      "leadTimeDaysP50": {
+        "mean": 4.65,
+        "min": 4.125,
+        "max": 5
+      },
+      "leadTimeDaysP90": {
+        "mean": 8.8625,
+        "min": 8.5,
+        "max": 9.875
+      },
+      "reviewWaitHoursP50": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "openChangesAtEnd": {
+        "mean": 1.95,
+        "min": 1,
+        "max": 4
+      },
+      "escapedPerFeature": {
+        "mean": 0.8286263750321478,
+        "min": 0.6441717791411042,
+        "max": 1.0648648648648649
+      },
+      "incidentsPerWeek": {
+        "mean": 2.2075,
+        "min": 1.3,
+        "max": 2.9
+      },
+      "timeShare": {
+        "author": 0.7911484375,
+        "review": 0.10100781250000002,
+        "rework": 0.048984375,
+        "incident": 0.058859375000000005,
+        "idle": 0
+      }
+    },
+    "none": {
+      "featuresPerWeek": {
+        "mean": 21.584999999999997,
+        "min": 20.25,
+        "max": 23.2
+      },
+      "leadTimeDaysP50": {
+        "mean": 9.55625,
+        "min": 7.5,
+        "max": 12.625
+      },
+      "leadTimeDaysP90": {
+        "mean": 16.65625,
+        "min": 12.625,
+        "max": 22.25
+      },
+      "reviewWaitHoursP50": {
+        "mean": 46.6,
+        "min": 32,
+        "max": 68
+      },
+      "openChangesAtEnd": {
+        "mean": 50.15,
+        "min": 22,
+        "max": 83
+      },
+      "escapedPerFeature": {
+        "mean": 0.905576136672237,
+        "min": 0.8168103448275862,
+        "max": 0.9951456310679612
+      },
+      "incidentsPerWeek": {
+        "mean": 5.8374999999999995,
+        "min": 4.8,
+        "max": 6.5
+      },
+      "timeShare": {
+        "author": 0.545015625,
+        "review": 0.19162500000000002,
+        "rework": 0.11105468749999999,
+        "incident": 0.15230468749999998,
+        "idle": 0
+      }
+    },
+    "wip": {
+      "featuresPerWeek": {
+        "mean": 21.305,
+        "min": 19.6,
+        "max": 22.65
+      },
+      "leadTimeDaysP50": {
+        "mean": 2.61875,
+        "min": 2.5,
+        "max": 2.75
+      },
+      "leadTimeDaysP90": {
+        "mean": 5.325,
+        "min": 4.625,
+        "max": 6.125
+      },
+      "reviewWaitHoursP50": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "openChangesAtEnd": {
+        "mean": 6.6,
+        "min": 5,
+        "max": 8
+      },
+      "escapedPerFeature": {
+        "mean": 0.8071784658359332,
+        "min": 0.7111111111111111,
+        "max": 1.0510204081632653
+      },
+      "incidentsPerWeek": {
+        "mean": 5.140000000000001,
+        "min": 4.15,
+        "max": 6.8
+      },
+      "timeShare": {
+        "author": 0.5098203124999999,
+        "review": 0.24217187500000006,
+        "rework": 0.11525,
+        "incident": 0.13218750000000004,
+        "idle": 0.0005703125
+      }
+    },
+    "routing": {
+      "featuresPerWeek": {
+        "mean": 23.345,
+        "min": 22.3,
+        "max": 24.4
+      },
+      "leadTimeDaysP50": {
+        "mean": 2.76875,
+        "min": 2,
+        "max": 3.625
+      },
+      "leadTimeDaysP90": {
+        "mean": 5.75,
+        "min": 4.375,
+        "max": 7
+      },
+      "reviewWaitHoursP50": {
+        "mean": 2.4,
+        "min": 0,
+        "max": 9
+      },
+      "openChangesAtEnd": {
+        "mean": 9.4,
+        "min": 2,
+        "max": 18
+      },
+      "escapedPerFeature": {
+        "mean": 0.8244577930127317,
+        "min": 0.7397540983606558,
+        "max": 0.922077922077922
+      },
+      "incidentsPerWeek": {
+        "mean": 5.66,
+        "min": 4.8,
+        "max": 6.75
+      },
+      "timeShare": {
+        "author": 0.5576640625,
+        "review": 0.18787500000000001,
+        "rework": 0.1257265625,
+        "incident": 0.128734375,
+        "idle": 0
+      }
+    },
+    "aiPre": {
+      "featuresPerWeek": {
+        "mean": 22.13,
+        "min": 20.7,
+        "max": 22.75
+      },
+      "leadTimeDaysP50": {
+        "mean": 6.81875,
+        "min": 5.75,
+        "max": 9.5
+      },
+      "leadTimeDaysP90": {
+        "mean": 11.49375,
+        "min": 9,
+        "max": 16.375
+      },
+      "reviewWaitHoursP50": {
+        "mean": 28,
+        "min": 22,
+        "max": 49
+      },
+      "openChangesAtEnd": {
+        "mean": 29.9,
+        "min": 22,
+        "max": 44
+      },
+      "escapedPerFeature": {
+        "mean": 0.6541025432022267,
+        "min": 0.5342465753424658,
+        "max": 0.8032407407407407
+      },
+      "incidentsPerWeek": {
+        "mean": 4.33,
+        "min": 3.35,
+        "max": 5.7
+      },
+      "timeShare": {
+        "author": 0.5374843750000002,
+        "review": 0.1942109375,
+        "rework": 0.16014062500000004,
+        "incident": 0.10816406250000002,
+        "idle": 0
+      }
+    },
+    "small": {
+      "featuresPerWeek": {
+        "mean": 20.150000000000006,
+        "min": 18.1,
+        "max": 21.7
+      },
+      "leadTimeDaysP50": {
+        "mean": 10.8,
+        "min": 6.25,
+        "max": 19.375
+      },
+      "leadTimeDaysP90": {
+        "mean": 19.68125,
+        "min": 9.125,
+        "max": 31.5
+      },
+      "reviewWaitHoursP50": {
+        "mean": 53.9,
+        "min": 24,
+        "max": 98
+      },
+      "openChangesAtEnd": {
+        "mean": 132.85,
+        "min": 32,
+        "max": 233
+      },
+      "escapedPerFeature": {
+        "mean": 0.6720920018632827,
+        "min": 0.5817307692307693,
+        "max": 0.7900552486187845
+      },
+      "incidentsPerWeek": {
+        "mean": 4.014999999999999,
+        "min": 2.9,
+        "max": 4.5
+      },
+      "timeShare": {
+        "author": 0.5751328125,
+        "review": 0.1948046875,
+        "rework": 0.128625,
+        "incident": 0.10143749999999999,
+        "idle": 0
+      }
+    },
+    "combined": {
+      "featuresPerWeek": {
+        "mean": 23.302500000000002,
+        "min": 22.35,
+        "max": 24.5
+      },
+      "leadTimeDaysP50": {
+        "mean": 1.99375,
+        "min": 1.875,
+        "max": 2.125
+      },
+      "leadTimeDaysP90": {
+        "mean": 4.39375,
+        "min": 4.125,
+        "max": 4.875
+      },
+      "reviewWaitHoursP50": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "openChangesAtEnd": {
+        "mean": 4.3,
+        "min": 1,
+        "max": 7
+      },
+      "escapedPerFeature": {
+        "mean": 0.5647288333111936,
+        "min": 0.46794871794871795,
+        "max": 0.6391304347826087
+      },
+      "incidentsPerWeek": {
+        "mean": 3.9849999999999994,
+        "min": 3.55,
+        "max": 4.75
+      },
+      "timeShare": {
+        "author": 0.5581328125,
+        "review": 0.18202343749999997,
+        "rework": 0.16992187499999997,
+        "incident": 0.0897421875,
+        "idle": 0.0001796875
+      }
+    },
+    "all": {
+      "featuresPerWeek": {
+        "mean": 20.330000000000002,
+        "min": 19.45,
+        "max": 21.15
+      },
+      "leadTimeDaysP50": {
+        "mean": 2.05625,
+        "min": 2,
+        "max": 2.125
+      },
+      "leadTimeDaysP90": {
+        "mean": 4.025,
+        "min": 3.75,
+        "max": 4.5
+      },
+      "reviewWaitHoursP50": {
+        "mean": 0.05,
+        "min": 0,
+        "max": 1
+      },
+      "openChangesAtEnd": {
+        "mean": 6.55,
+        "min": 3,
+        "max": 8
+      },
+      "escapedPerFeature": {
+        "mean": 0.40768629248102417,
+        "min": 0.3262411347517731,
+        "max": 0.4730077120822622
+      },
+      "incidentsPerWeek": {
+        "mean": 2.495,
+        "min": 2,
+        "max": 3.15
+      },
+      "timeShare": {
+        "author": 0.5210234375,
+        "review": 0.2415546875,
+        "rework": 0.19055468750000001,
+        "incident": 0.04681250000000001,
+        "idle": 0.00005468750000000001
+      }
+    }
+  },
+  "sensitivity": {
+    "default": {
+      "label": "Default assumptions",
+      "crossover": 3
+    },
+    "moreCode": {
+      "label": "AI writes 30% more lines per feature",
+      "crossover": 2.5
+    },
+    "lessReview": {
+      "label": "Review budget 15% of the day, not 20%",
+      "crossover": 2
+    },
+    "moreReview": {
+      "label": "Review budget 25% of the day",
+      "crossover": 4.5
+    },
+    "fasterReview": {
+      "label": "Reviewers read 300 lines/hour, not 200",
+      "crossover": 4
+    },
+    "noPressure": {
+      "label": "No rushed reviews after long waits",
+      "crossover": 3
+    },
+    "fewerDefects": {
+      "label": "Half the defects (4 per 1,000 lines)",
+      "crossover": 3
+    }
+  }
+}

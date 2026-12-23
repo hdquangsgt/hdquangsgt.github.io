@@ -1,0 +1,32 @@
+{
+  "$comment": "Which paths are risky, how big a change may be at each risk tier, and what an AI-assisted change must say about itself. Edit the globs to match your repository.",
+  "tiers": {
+    "high": {
+      "paths": ["**/auth/**", "**/payments/**", "**/permissions/**", "**/migrations/**", "**/*.sql", "infra/**", ".github/workflows/**"],
+      "maxLines": 300,
+      "reviewers": 2,
+      "reviewDepth": "deep review by a code owner, threat model in Risk notes, staged rollout"
+    },
+    "medium": {
+      "paths": ["src/**", "lib/**"],
+      "maxLines": 400,
+      "reviewers": 1,
+      "reviewDepth": "owner review plus regression tests"
+    },
+    "low": {
+      "paths": ["docs/**", "**/*.md", "src/ui/**/*.css", "**/__snapshots__/**"],
+      "maxLines": 800,
+      "reviewers": 1,
+      "reviewDepth": "automated gates plus a quick review"
+    }
+  },
+  "defaultTier": "medium",
+  "ignore": ["**/package-lock.json", "**/pnpm-lock.yaml", "**/yarn.lock", "**/*.min.js", "**/dist/**"],
+  "maxConcerns": 2,
+  "evidence": {
+    "aiMarker": "- [x] AI-assisted",
+    "sections": ["Intent", "Scope", "Evidence", "Risk notes", "Open questions"],
+    "placeholders": ["todo", "tbd", "n/a", "-", "..."],
+    "intentMustReference": "criteri"
+  }
+}

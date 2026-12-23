@@ -1,0 +1,48 @@
+# Example GitHub Actions workflow. Copy to .github/workflows/change-gate.yml in your repository, together with
+# gate.mjs and policy.json under tools/change-gate/, and pull_request_template.md under .github/.
+name: Change gate
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run the gate
+        id: gate
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s' "$PR_BODY" > "$RUNNER_TEMP/body.md"
+          set +e
+          node tools/change-gate/gate.mjs --base "origin/${{ github.base_ref }}" --head HEAD \
+            --body "$RUNNER_TEMP/body.md" --json > "$RUNNER_TEMP/gate.json"
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+          node tools/change-gate/gate.mjs --base "origin/${{ github.base_ref }}" --head HEAD \
+            --body "$RUNNER_TEMP/body.md" > "$RUNNER_TEMP/report.txt"
+          cat "$RUNNER_TEMP/report.txt"
+
+      - name: Apply labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          labels=$(node -e "console.log(require(process.argv[1]).labels.join(','))" "$RUNNER_TEMP/gate.json")
+          gh pr edit "${{ github.event.pull_request.number }}" --add-label "$labels"
+
+      - name: Fail when a rule fails
+        if: steps.gate.outputs.status != '0'
+        run: exit 1
