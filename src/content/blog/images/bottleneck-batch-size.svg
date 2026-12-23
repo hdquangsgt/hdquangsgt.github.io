@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="422" viewBox="0 0 720 422" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="422"/>
+  <text x="20" y="30" class="t h">Shrink the change before anyone reviews it</text>
+  <text x="20" y="62" class="t h s">One agent change</text>
+  <rect class="warn" x="20" y="74" width="300" height="200" rx="8"/>
+  <rect class="box" x="36" y="96" width="48" height="24" rx="2"/>
+  <rect class="box" x="92" y="96" width="48" height="24" rx="2"/>
+  <rect class="box" x="148" y="96" width="48" height="24" rx="2"/>
+  <rect class="box" x="204" y="96" width="48" height="24" rx="2"/>
+  <rect class="box" x="260" y="96" width="48" height="24" rx="2"/>
+  <rect class="box" x="36" y="130" width="48" height="24" rx="2"/>
+  <rect class="box" x="92" y="130" width="48" height="24" rx="2"/>
+  <rect class="box" x="148" y="130" width="48" height="24" rx="2"/>
+  <rect class="box" x="204" y="130" width="48" height="24" rx="2"/>
+  <rect class="box" x="260" y="130" width="48" height="24" rx="2"/>
+  <rect class="box" x="36" y="164" width="48" height="24" rx="2"/>
+  <rect class="box" x="92" y="164" width="48" height="24" rx="2"/>
+  <rect class="box" x="148" y="164" width="48" height="24" rx="2"/>
+  <rect class="box" x="204" y="164" width="48" height="24" rx="2"/>
+  <rect class="box" x="260" y="164" width="48" height="24" rx="2"/>
+  <rect class="box" x="36" y="198" width="48" height="24" rx="2"/>
+  <rect class="box" x="92" y="198" width="48" height="24" rx="2"/>
+  <rect class="box" x="148" y="198" width="48" height="24" rx="2"/>
+  <rect class="box" x="204" y="198" width="48" height="24" rx="2"/>
+  <rect class="box" x="260" y="198" width="48" height="24" rx="2"/>
+  <rect class="box" x="36" y="232" width="48" height="24" rx="2"/>
+  <text x="170" y="296" text-anchor="middle" class="m xs">21 files · 1,400 lines · 4 concerns mixed</text>
+  <rect class="warn" x="20" y="312" width="300" height="64" rx="8"/>
+  <text x="170" y="338" text-anchor="middle" class="t h">Reviewer skims, then approves</text>
+  <text x="170" y="358" text-anchor="middle" class="m s">a failure rolls back everything</text>
+  <path class="line" d="M330 174 L382 174" marker-end="url(#a)"/>
+  <text x="356" y="162" text-anchor="middle" class="m xs h">split</text>
+  <text x="390" y="62" class="t h s">The same work, as a stack</text>
+  <rect class="core" x="390" y="74" width="312" height="44" rx="6"/>
+  <text x="404" y="93" class="t s h">1 · Refactor, no behavior change</text>
+  <text x="404" y="110" class="m xs">8 files · tests unchanged</text>
+  <rect class="core" x="390" y="126" width="312" height="44" rx="6"/>
+  <text x="404" y="145" class="t s h">2 · Schema change</text>
+  <text x="404" y="162" class="m xs">2 files · migration + rollback</text>
+  <rect class="core" x="390" y="178" width="312" height="44" rx="6"/>
+  <text x="404" y="197" class="t s h">3 · Endpoint + tests</text>
+  <text x="404" y="214" class="m xs">6 files · criteria 1–3</text>
+  <rect class="core" x="390" y="230" width="312" height="44" rx="6"/>
+  <text x="404" y="249" class="t s h">4 · UI wiring</text>
+  <text x="404" y="266" class="m xs">5 files · behind a flag</text>
+  <rect class="core" x="390" y="312" width="312" height="64" rx="8"/>
+  <text x="546" y="338" text-anchor="middle" class="t h">Each piece reviewed with focus</text>
+  <text x="546" y="358" text-anchor="middle" class="m s">and shipped or reverted on its own</text>
+  <text x="20" y="408" class="m xs">Illustrative sizes. Ask agents for one concern per change, and limit how many AI changes can be open at once.</text>
+</svg>

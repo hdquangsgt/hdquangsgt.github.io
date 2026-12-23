@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="284" viewBox="0 0 720 284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="284"/>
+  <text x="20" y="30" class="t h">Coding got 70% faster. The release got about 12% faster.</text>
+  <text x="20" y="92" class="t h s">Before AI</text>
+  <rect class="box" x="130" y="66" width="80" height="40" rx="3"/>
+  <text x="170" y="91" text-anchor="middle" class="t xs">Clarify</text>
+  <rect class="core" x="210" y="66" width="200" height="40" rx="3"/>
+  <text x="310" y="91" text-anchor="middle" class="t xs">Code</text>
+  <rect class="warn" x="410" y="66" width="80" height="40" rx="3"/>
+  <text x="450" y="91" text-anchor="middle" class="t xs">Queue</text>
+  <rect class="warn" x="490" y="66" width="40" height="40" rx="3"/>
+  <text x="510" y="58" text-anchor="middle" class="m xs">Review</text>
+  <rect class="warn" x="530" y="66" width="80" height="40" rx="3"/>
+  <text x="570" y="91" text-anchor="middle" class="t xs">Test + secure</text>
+  <rect class="box" x="610" y="66" width="40" height="40" rx="3"/>
+  <text x="630" y="58" text-anchor="middle" class="m xs">Deploy</text>
+  <text x="658" y="92" class="t s h">13 d</text>
+  <text x="20" y="156" class="t h s">With AI</text>
+  <rect class="box" x="130" y="130" width="80" height="40" rx="3"/>
+  <text x="170" y="155" text-anchor="middle" class="t xs">Clarify</text>
+  <rect class="core" x="210" y="130" width="60" height="40" rx="3"/>
+  <text x="240" y="155" text-anchor="middle" class="t xs">Code</text>
+  <rect class="warn" x="270" y="130" width="120" height="40" rx="3"/>
+  <text x="330" y="155" text-anchor="middle" class="t xs">Queue</text>
+  <rect class="warn" x="390" y="130" width="60" height="40" rx="3"/>
+  <text x="420" y="155" text-anchor="middle" class="t xs">Review</text>
+  <rect class="warn" x="450" y="130" width="80" height="40" rx="3"/>
+  <text x="490" y="155" text-anchor="middle" class="t xs">Test + secure</text>
+  <rect class="os" x="530" y="130" width="20" height="40" rx="3"/>
+  <text x="550" y="186" text-anchor="end" class="m xs">Rework</text>
+  <rect class="box" x="550" y="130" width="40" height="40" rx="3"/>
+  <text x="554" y="186" class="m xs">Deploy</text>
+  <text x="598" y="156" class="t s h">11.5 d</text>
+  <text x="20" y="222" class="t s">Longer review queues and some rework absorb part of the coding gain.</text>
+  <text x="20" y="252" class="m xs">Illustrative days for one feature, not data. In this example the coding segment shrinks from 5 to 1.5 days,</text>
+  <text x="20" y="270" class="m xs">but end-to-end lead time only drops from 13 to 11.5. Measure your own pipeline before assuming either number.</text>
+</svg>

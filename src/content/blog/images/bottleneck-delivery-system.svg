@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="506" viewBox="0 0 720 506" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="506"/>
+  <text x="20" y="30" class="t h">A delivery system that can absorb AI output</text>
+  <rect class="box" x="20" y="50" width="210" height="58" rx="8"/>
+  <text x="125" y="74" text-anchor="middle" class="t h">Intent</text>
+  <text x="125" y="94" text-anchor="middle" class="m s">spec + acceptance criteria</text>
+  <rect class="box" x="250" y="50" width="210" height="58" rx="8"/>
+  <text x="355" y="74" text-anchor="middle" class="t h">Context</text>
+  <text x="355" y="94" text-anchor="middle" class="m s">repo, architecture, policy</text>
+  <path class="line" d="M125 110 L125 146" marker-end="url(#a)"/>
+  <path class="line" d="M355 110 L355 146" marker-end="url(#a)"/>
+  <rect class="core" x="20" y="148" width="440" height="52" rx="8"/>
+  <text x="240" y="169" text-anchor="middle" class="t h">Agent drafts the change</text>
+  <text x="240" y="189" text-anchor="middle" class="m s">labelled as AI-assisted and traced to the task</text>
+  <path class="line" d="M240 202 L240 230" marker-end="url(#a)"/>
+  <rect class="obs" x="20" y="232" width="440" height="52" rx="8"/>
+  <text x="240" y="253" text-anchor="middle" class="t h">Automated gates</text>
+  <text x="240" y="273" text-anchor="middle" class="m s">build · tests · static analysis · dependencies · secrets</text>
+  <path class="dash" d="M462 258 L480 258 L480 174 L466 174" marker-end="url(#a)"/>
+  <text x="486" y="212" class="m xs">fail:</text>
+  <text x="486" y="228" class="m xs">fix</text>
+  <path class="line" d="M125 286 L125 314" marker-end="url(#a)"/>
+  <path class="line" d="M355 286 L355 314" marker-end="url(#a)"/>
+  <text x="240" y="304" text-anchor="middle" class="m xs h">route by risk</text>
+  <rect class="box" x="20" y="316" width="210" height="58" rx="8"/>
+  <text x="125" y="340" text-anchor="middle" class="t h">Low risk</text>
+  <text x="125" y="360" text-anchor="middle" class="m s">automated gates + quick review</text>
+  <rect class="ext" x="250" y="316" width="210" height="58" rx="8"/>
+  <text x="355" y="340" text-anchor="middle" class="t h">High risk</text>
+  <text x="355" y="360" text-anchor="middle" class="m s">deep review, threat model</text>
+  <path class="line" d="M125 376 L125 404" marker-end="url(#a)"/>
+  <path class="line" d="M355 376 L355 404" marker-end="url(#a)"/>
+  <rect class="box" x="20" y="406" width="440" height="52" rx="8"/>
+  <text x="240" y="427" text-anchor="middle" class="t h">Staged rollout</text>
+  <text x="240" y="447" text-anchor="middle" class="m s">observability · rollback · named human owner</text>
+  <rect class="obs" x="556" y="148" width="146" height="310" rx="8"/>
+  <text x="629" y="172" text-anchor="middle" class="t h s">Measure the flow</text>
+  <text x="568" y="200" class="m s">· lead time</text>
+  <text x="568" y="224" class="m s">· review queue time</text>
+  <text x="568" y="248" class="m s">· change failure rate</text>
+  <text x="568" y="272" class="m s">· defect escapes</text>
+  <text x="568" y="296" class="m s">· rework effort</text>
+  <text x="568" y="320" class="m s">· security findings</text>
+  <text x="568" y="344" class="m s">· cost per feature</text>
+  <path class="dash" d="M462 432 L520 432 L520 79 L462 79" marker-end="url(#a)"/>
+  <text x="534" y="128" class="m xs">incidents and escapes become</text>
+  <text x="534" y="142" class="m xs">new tests and context</text>
+  <text x="20" y="492" class="m xs">A proposal, not a standard. Purple marks where a person decides. Size each gate to the system's risk.</text>
+</svg>

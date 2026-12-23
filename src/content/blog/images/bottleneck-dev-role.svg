@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="370"/>
+  <text x="20" y="30" class="t h">The job shifts from writing code to owning what ships</text>
+  <text x="20" y="80" class="t s h">Before AI</text>
+  <rect class="barm" x="180" y="58" width="282.40000000000003" height="32" rx="3" opacity="1"><title>Before AI: Writing 79%</title></rect>
+  <text x="188" y="79" class="t xs h">Writing 79%</text>
+  <rect class="barw" x="464.40000000000003" y="58" width="34.0" height="32" rx="3" opacity="0.6000000000000001"><title>Before AI: Review 10%</title></rect>
+  <rect class="barw" x="500.40000000000003" y="58" width="16.0" height="32" rx="3" opacity="0.8"><title>Before AI: Fixing findings 5%</title></rect>
+  <rect class="barw" x="518.4000000000001" y="58" width="19.6" height="32" rx="3" opacity="1.0"><title>Before AI: Incidents 6%</title></rect>
+  <text x="548" y="79" class="wt xs h">21% checking and fixing</text>
+  <text x="20" y="130" class="t s h">AI writes 4× faster</text>
+  <rect class="barm" x="180" y="108" width="199.6" height="32" rx="3" opacity="1"><title>AI writes 4× faster: Writing 56%</title></rect>
+  <text x="188" y="129" class="t xs h">Writing 56%</text>
+  <rect class="barw" x="381.6" y="108" width="62.8" height="32" rx="3" opacity="0.6000000000000001"><title>AI writes 4× faster: Review 18%</title></rect>
+  <rect class="barw" x="446.40000000000003" y="108" width="59.2" height="32" rx="3" opacity="0.8"><title>AI writes 4× faster: Fixing findings 17%</title></rect>
+  <rect class="barw" x="507.6" y="108" width="30.4" height="32" rx="3" opacity="1.0"><title>AI writes 4× faster: Incidents 9%</title></rect>
+  <text x="548" y="129" class="wt xs h">44% checking and fixing</text>
+  <rect class="barw" x="180" y="160" width="14" height="12" rx="2" opacity="0.6"/>
+  <text x="200" y="171" class="m xs">review</text>
+  <rect class="barw" x="252" y="160" width="14" height="12" rx="2" opacity="0.8"/>
+  <text x="272" y="171" class="m xs">fixing findings</text>
+  <rect class="barw" x="387" y="160" width="14" height="12" rx="2" opacity="1.0"/>
+  <text x="407" y="171" class="m xs">incidents</text>
+  <text x="20" y="196" class="m xs">Share of engineer time in the simulation (Part IV), with the practices from Part III switched on. Model output, not a survey.</text>
+  <rect class="core" x="20" y="212" width="162" height="118" rx="8"/>
+  <text x="34" y="238" class="t h">1 · Specify</text>
+  <text x="34" y="262" class="m xs">acceptance criteria</text>
+  <text x="34" y="280" class="m xs">and context, before</text>
+  <text x="34" y="298" class="m xs">the agent starts</text>
+  <rect class="obs" x="192" y="212" width="162" height="118" rx="8"/>
+  <text x="206" y="238" class="t h">2 · Verify</text>
+  <text x="206" y="262" class="m xs">own the tests that</text>
+  <text x="206" y="280" class="m xs">decide correctness;</text>
+  <text x="206" y="298" class="m xs">prove fail → pass</text>
+  <rect class="ext" x="364" y="212" width="162" height="118" rx="8"/>
+  <text x="378" y="238" class="t h">3 · Guard</text>
+  <text x="378" y="262" class="m xs">keep layers, public</text>
+  <text x="378" y="280" class="m xs">APIs and patterns</text>
+  <text x="378" y="298" class="m xs">intact</text>
+  <rect class="warn" x="536" y="212" width="162" height="118" rx="8"/>
+  <text x="550" y="238" class="t h">4 · Prove</text>
+  <text x="550" y="262" class="m xs">leave evidence a</text>
+  <text x="550" y="280" class="m xs">client can check,</text>
+  <text x="550" y="298" class="m xs">and sign it</text>
+  <text x="20" y="356" class="m xs">AI writes more of the code. Developers decide what correct means, check it, protect the system, and answer for it.</text>
+</svg>

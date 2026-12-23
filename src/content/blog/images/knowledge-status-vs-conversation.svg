@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.8; }
+    .step { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.4; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .good { fill: #0b6b52; }
+    .bad { fill: #a33f1c; }
+    .h { font-weight: 700; }
+    .s { font-size: 13px; }
+    .r { font-size: 14px; }
+    .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; }
+    .num { fill: var(--color-bg, #ffffff); stroke: #1f5fbf; stroke-width: 1.4; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .step { fill: #17233a; stroke: #8ab6ff; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .good { fill: #6fd3ae; }
+      .bad { fill: #f3a184; }
+      .line { stroke: var(--color-text-muted, #a2a9b1); }
+      .num { fill: var(--color-bg, #121416); stroke: #8ab6ff; }
+    }
+  </style>
+  <rect class="bg" width="720" height="460"/>
+
+  <text x="20" y="26" class="t h">Daily Meeting record</text>
+  <text x="380" y="26" class="t h">AI conversation for the same task</text>
+
+  <rect class="box" x="20" y="40" width="320" height="120" rx="8"/>
+  <text x="38" y="72" class="t mono">IMC-7087</text>
+  <text x="38" y="96" class="t mono">Layer: 保安林</text>
+  <text x="38" y="120" class="t mono">Status:</text>
+  <text x="38" y="144" class="t mono">Implementation in progress.</text>
+
+  <text x="20" y="196" class="good h r">Answers</text>
+  <text x="20" y="218" class="t r">Who is working on what, and how far along.</text>
+
+  <text x="20" y="258" class="bad h r">Does not answer</text>
+  <text x="20" y="282" class="t r">• What the requirement actually means</text>
+  <text x="20" y="304" class="t r">• Which existing pattern to follow</text>
+  <text x="20" y="326" class="t r">• What was tried, and what failed</text>
+  <text x="20" y="348" class="t r">• What the final fix was</text>
+  <text x="20" y="370" class="t r">• How the fix was verified</text>
+
+  <rect class="step" x="380" y="40" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="61" r="12"/><text x="402" y="66" text-anchor="middle" class="t s h">1</text>
+  <text x="424" y="66" class="t r">Requirement: add the 保安林 layer</text>
+  <path class="line" d="M402 82 L402 92"/>
+
+  <rect class="step" x="380" y="92" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="113" r="12"/><text x="402" y="118" text-anchor="middle" class="t s h">2</text>
+  <text x="424" y="118" class="t r">Similar layer exists: 自然公園地区</text>
+  <path class="line" d="M402 134 L402 144"/>
+
+  <rect class="step" x="380" y="144" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="165" r="12"/><text x="402" y="170" text-anchor="middle" class="t s h">3</text>
+  <text x="424" y="170" class="t r">Found where layers are registered</text>
+  <path class="line" d="M402 186 L402 196"/>
+
+  <rect class="step" x="380" y="196" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="217" r="12"/><text x="402" y="222" text-anchor="middle" class="t s h">4</text>
+  <text x="424" y="222" class="t r">Change config A; no database change</text>
+  <path class="line" d="M402 238 L402 248"/>
+
+  <rect class="step" x="380" y="248" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="269" r="12"/><text x="402" y="274" text-anchor="middle" class="t s h">5</text>
+  <text x="424" y="274" class="t r">Built on the existing pattern</text>
+  <path class="line" d="M402 290 L402 300"/>
+
+  <rect class="os" x="380" y="300" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="321" r="12"/><text x="402" y="326" text-anchor="middle" class="t s h">6</text>
+  <text x="424" y="326" class="t r">Test X failed on condition Y</text>
+  <path class="line" d="M402 342 L402 352"/>
+
+  <rect class="core" x="380" y="352" width="320" height="42" rx="8"/>
+  <circle class="num" cx="402" cy="373" r="12"/><text x="402" y="378" text-anchor="middle" class="t s h">7</text>
+  <text x="424" y="378" class="t r">Fixed, re-verified: passed</text>
+
+  <text x="360" y="436" text-anchor="middle" class="t h">Status says where the work is. The conversation shows how it was done.</text>
+</svg>

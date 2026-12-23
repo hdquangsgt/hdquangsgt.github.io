@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="476" viewBox="0 0 720 476" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="30" class="t h">Make the agent bring its evidence</text>
+  <rect class="box" x="20" y="48" width="480" height="388" rx="10"/>
+  <text x="38" y="76" class="t h">Add token refresh to session API</text>
+  <rect class="ext" x="38" y="86" width="96" height="20" rx="10"/>
+  <text x="86" y="100" text-anchor="middle" class="pt xs h">AI-assisted</text>
+  <rect class="warn" x="142" y="86" width="132" height="20" rx="10"/>
+  <text x="208" y="100" text-anchor="middle" class="wt xs h">risk tier: high</text>
+  <line class="thin" x1="38" y1="124" x2="482" y2="124"/>
+  <text x="38" y="144" class="t s h">Intent</text>
+  <text x="150" y="144" class="m xs">Ticket AUTH-142 · criteria 1–4 mapped to tests</text>
+  <line class="thin" x1="38" y1="176" x2="482" y2="176"/>
+  <text x="38" y="196" class="t s h">Scope</text>
+  <text x="150" y="196" class="m xs">6 files in auth/ · no changes outside auth/</text>
+  <text x="150" y="214" class="m xs">public API unchanged</text>
+  <line class="thin" x1="38" y1="246" x2="482" y2="246"/>
+  <text x="38" y="266" class="t s h">Evidence</text>
+  <text x="150" y="266" class="m xs">build ✓ · type check ✓ · 14 tests added, all pass</text>
+  <text x="150" y="284" class="m xs">static analysis: 0 new · dependencies: none added</text>
+  <line class="thin" x1="38" y1="316" x2="482" y2="316"/>
+  <text x="38" y="336" class="t s h">Risk notes</text>
+  <text x="150" y="336" class="m xs">touches session expiry; token reuse path is new</text>
+  <line class="thin" x1="38" y1="368" x2="482" y2="368"/>
+  <text x="38" y="388" class="t s h">Open questions</text>
+  <text x="150" y="388" class="m xs">should refresh be blocked for revoked devices?</text>
+  <rect class="obs" x="524" y="48" width="178" height="388" rx="10"/>
+  <text x="538" y="74" class="t h s">What it changes</text>
+  <text x="538" y="104" class="bt xs h">Intent</text>
+  <text x="538" y="122" class="m xs">reviewer checks the right</text>
+  <text x="538" y="138" class="m xs">thing, not just the diff</text>
+  <text x="538" y="168" class="bt xs h">Scope</text>
+  <text x="538" y="186" class="m xs">surprises outside scope</text>
+  <text x="538" y="202" class="m xs">stand out at once</text>
+  <text x="538" y="232" class="bt xs h">Evidence</text>
+  <text x="538" y="250" class="m xs">machine checks arrive</text>
+  <text x="538" y="266" class="m xs">with the change</text>
+  <text x="538" y="296" class="bt xs h">Risk notes</text>
+  <text x="538" y="314" class="m xs">attention goes to the</text>
+  <text x="538" y="330" class="m xs">risky path first</text>
+  <text x="538" y="360" class="bt xs h">Open questions</text>
+  <text x="538" y="378" class="m xs">the agent's uncertainty</text>
+  <text x="538" y="394" class="m xs">is written down</text>
+  <text x="20" y="462" class="m xs">Illustrative template; every value is invented. CI re-runs every check the agent reports.</text>
+</svg>

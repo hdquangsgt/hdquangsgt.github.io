@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .human { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .h { font-weight: 700; }
+    .s { font-size: 13px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .flow { stroke: #0b6b52; stroke-width: 2.2; fill: none; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .human { fill: #241b33; stroke: #c6a2f5; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .line { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="350"/>
+
+  <text x="20" y="26" class="t h">Knowledge creation <tspan class="m s">· once, after the work is done (what the proposed tool builds)</tspan></text>
+  <rect class="box" x="20" y="40" width="155" height="56" rx="8"/>
+  <text x="97" y="64" text-anchor="middle" class="t h">Conversation</text>
+  <text x="97" y="84" text-anchor="middle" class="m s">IMC-7087 chat</text>
+  <path class="line" d="M175 68 L193 68" marker-end="url(#a)"/>
+  <rect class="box" x="195" y="40" width="155" height="56" rx="8"/>
+  <text x="272" y="64" text-anchor="middle" class="t h">Filter</text>
+  <text x="272" y="84" text-anchor="middle" class="m s">drop noise, mask secrets</text>
+  <path class="line" d="M350 68 L368 68" marker-end="url(#a)"/>
+  <rect class="box" x="370" y="40" width="155" height="56" rx="8"/>
+  <text x="447" y="64" text-anchor="middle" class="t h">Extract</text>
+  <text x="447" y="84" text-anchor="middle" class="m s">draft a structured entry</text>
+  <path class="line" d="M525 68 L543 68" marker-end="url(#a)"/>
+  <rect class="human" x="545" y="40" width="155" height="56" rx="8"/>
+  <text x="622" y="64" text-anchor="middle" class="t h">Review</text>
+  <text x="622" y="84" text-anchor="middle" class="m s">a person approves</text>
+  <path class="flow" d="M622 96 L622 134" marker-end="url(#ag)"/>
+
+  <rect class="core" x="20" y="136" width="680" height="50" rx="8"/>
+  <text x="360" y="166" text-anchor="middle" class="t h">Knowledge Base <tspan class="m s" font-weight="400">· reviewed entries, each linked to its source and verification status</tspan></text>
+
+  <text x="20" y="298" class="t h">Knowledge retrieval <tspan class="m s">· every time someone asks a related question</tspan></text>
+  <rect class="obs" x="20" y="214" width="124" height="56" rx="8"/>
+  <text x="82" y="238" text-anchor="middle" class="t h">Question</text>
+  <text x="82" y="258" text-anchor="middle" class="m s">“add a layer?”</text>
+  <path class="line" d="M144 242 L157 242" marker-end="url(#a)"/>
+  <rect class="obs" x="159" y="214" width="124" height="56" rx="8"/>
+  <text x="221" y="238" text-anchor="middle" class="t h">Search</text>
+  <text x="221" y="258" text-anchor="middle" class="m s">words + meaning</text>
+  <path class="flow" d="M221 186 L221 212" marker-end="url(#ag)"/>
+  <path class="line" d="M283 242 L296 242" marker-end="url(#a)"/>
+  <rect class="obs" x="298" y="214" width="124" height="56" rx="8"/>
+  <text x="360" y="238" text-anchor="middle" class="t h">Context</text>
+  <text x="360" y="258" text-anchor="middle" class="m s">top entries</text>
+  <path class="line" d="M422 242 L435 242" marker-end="url(#a)"/>
+  <rect class="obs" x="437" y="214" width="124" height="56" rx="8"/>
+  <text x="499" y="238" text-anchor="middle" class="t h">Answer</text>
+  <text x="499" y="258" text-anchor="middle" class="m s">AI drafts a plan</text>
+  <path class="line" d="M561 242 L574 242" marker-end="url(#a)"/>
+  <rect class="human" x="576" y="214" width="124" height="56" rx="8"/>
+  <text x="638" y="238" text-anchor="middle" class="t h">Verify</text>
+  <text x="638" y="258" text-anchor="middle" class="m s">developer checks</text>
+
+  <text x="360" y="332" text-anchor="middle" class="m s">Retrieval only returns what creation put there. Weak entries in, weak context out.</text>
+</svg>

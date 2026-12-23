@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="502" viewBox="0 0 720 502" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="502"/>
+  <text x="20" y="30" class="t h">Each bottleneck has its own levers</text>
+  <text x="20" y="62" class="m xs h">Bottleneck</text>
+  <text x="232" y="62" class="m xs h">Levers that ease it</text>
+  <text x="566" y="62" class="m xs h">What it reduces</text>
+  <rect class="warn" x="20" y="72" width="200" height="42" rx="6"/>
+  <text x="32" y="98" class="t xs h">Unclear intent or context</text>
+  <rect class="box" x="226" y="72" width="330" height="42" rx="6"/>
+  <text x="238" y="90" class="t xs">acceptance criteria before delegating;</text>
+  <text x="238" y="106" class="t xs">context files: architecture, conventions, policy</text>
+  <rect class="core" x="562" y="72" width="140" height="42" rx="6"/>
+  <text x="572" y="98" class="t xs">rework</text>
+  <rect class="warn" x="20" y="122" width="200" height="42" rx="6"/>
+  <text x="32" y="148" class="t xs h">Review queue</text>
+  <rect class="box" x="226" y="122" width="330" height="42" rx="6"/>
+  <text x="238" y="140" class="t xs">smaller changes; a cap on open AI changes;</text>
+  <text x="238" y="156" class="t xs">route by risk; AI pre-review on low-risk work</text>
+  <rect class="core" x="562" y="122" width="140" height="42" rx="6"/>
+  <text x="572" y="148" class="t xs">queue time</text>
+  <rect class="warn" x="20" y="172" width="200" height="42" rx="6"/>
+  <text x="32" y="198" class="t xs h">Reviewer understanding</text>
+  <rect class="box" x="226" y="172" width="330" height="42" rx="6"/>
+  <text x="238" y="190" class="t xs">summaries tied to the task and criteria;</text>
+  <text x="238" y="206" class="t xs">overview, then risky files, then snippets</text>
+  <rect class="core" x="562" y="172" width="140" height="42" rx="6"/>
+  <text x="572" y="198" class="t xs">review effort</text>
+  <rect class="warn" x="20" y="222" width="200" height="42" rx="6"/>
+  <text x="32" y="248" class="t xs h">Testing and regressions</text>
+  <rect class="box" x="226" y="222" width="330" height="42" rx="6"/>
+  <text x="238" y="240" class="t xs">tests for critical behavior first;</text>
+  <text x="238" y="256" class="t xs">review generated tests like code</text>
+  <rect class="core" x="562" y="222" width="140" height="42" rx="6"/>
+  <text x="572" y="248" class="t xs">escaped defects</text>
+  <rect class="warn" x="20" y="272" width="200" height="42" rx="6"/>
+  <text x="32" y="298" class="t xs h">Security</text>
+  <rect class="box" x="226" y="272" width="330" height="42" rx="6"/>
+  <text x="238" y="290" class="t xs">secret, dependency and static scans on every change;</text>
+  <text x="238" y="306" class="t xs">threat model for the high-risk tier</text>
+  <rect class="core" x="562" y="272" width="140" height="42" rx="6"/>
+  <text x="572" y="298" class="t xs">missed findings</text>
+  <rect class="warn" x="20" y="322" width="200" height="42" rx="6"/>
+  <text x="32" y="348" class="t xs h">Release and operations</text>
+  <rect class="box" x="226" y="322" width="330" height="42" rx="6"/>
+  <text x="238" y="340" class="t xs">feature flags, staged rollout,</text>
+  <text x="238" y="356" class="t xs">automated rollback, observability</text>
+  <rect class="core" x="562" y="322" width="140" height="42" rx="6"/>
+  <text x="572" y="348" class="t xs">blast radius</text>
+  <rect class="warn" x="20" y="372" width="200" height="42" rx="6"/>
+  <text x="32" y="398" class="t xs h">Governance and adoption</text>
+  <rect class="box" x="226" y="372" width="330" height="42" rx="6"/>
+  <text x="238" y="390" class="t xs">clear AI-use policy; label AI-assisted changes;</text>
+  <text x="238" y="406" class="t xs">train people to review, not only to prompt</text>
+  <rect class="core" x="562" y="372" width="140" height="42" rx="6"/>
+  <text x="572" y="398" class="t xs">audit gaps</text>
+  <rect class="warn" x="20" y="422" width="200" height="42" rx="6"/>
+  <text x="32" y="448" class="t xs h">Compute cost and capacity</text>
+  <rect class="box" x="226" y="422" width="330" height="42" rx="6"/>
+  <text x="238" y="440" class="t xs">right-size the model to the task; set budgets;</text>
+  <text x="238" y="456" class="t xs">track cost per delivered feature</text>
+  <rect class="core" x="562" y="422" width="140" height="42" rx="6"/>
+  <text x="572" y="448" class="t xs">surprise spend</text>
+  <text x="20" y="488" class="m xs">A starting map, not a prescription: pick the row where your changes actually wait, and size each lever to the risk.</text>
+</svg>

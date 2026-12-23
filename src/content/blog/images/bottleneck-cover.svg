@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="376" viewBox="0 0 720 376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="376"/>
+  <text x="20" y="32" class="t h l">Generation scales faster than verification</text>
+  <path class="box" d="M30 70 L320 70 L420 160 L560 160 L560 220 L420 220 L320 310 L30 310 Z"/>
+  <rect class="core" x="50" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="88" width="34" height="18" rx="3"/>
+  <rect class="core" x="50" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="124" width="34" height="18" rx="3"/>
+  <rect class="core" x="50" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="160" width="34" height="18" rx="3"/>
+  <rect class="core" x="50" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="196" width="34" height="18" rx="3"/>
+  <rect class="core" x="50" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="232" width="34" height="18" rx="3"/>
+  <rect class="core" x="50" y="268" width="34" height="18" rx="3"/>
+  <rect class="core" x="94" y="268" width="34" height="18" rx="3"/>
+  <rect class="core" x="138" y="268" width="34" height="18" rx="3"/>
+  <rect class="core" x="182" y="268" width="34" height="18" rx="3"/>
+  <rect class="core" x="226" y="268" width="34" height="18" rx="3"/>
+  <rect class="core" x="270" y="268" width="34" height="18" rx="3"/>
+  <text x="175" y="332" text-anchor="middle" class="m s">AI-generated changes</text>
+  <rect class="warn" x="420" y="160" width="140" height="60" rx="0"/>
+  <text x="490" y="186" text-anchor="middle" class="t h">Verify</text>
+  <text x="490" y="205" text-anchor="middle" class="m s">integrate · adopt</text>
+  <text x="490" y="246" text-anchor="middle" class="wt s h">the narrowest stage</text>
+  <text x="490" y="264" text-anchor="middle" class="wt s h">sets the pace</text>
+  <path class="flow" d="M562 190 L600 190" marker-end="url(#ag)"/>
+  <circle class="core" cx="640" cy="150" r="16"/>
+  <path class="flow" d="M632 150 L638 156 L649 144"/>
+  <circle class="core" cx="640" cy="190" r="16"/>
+  <path class="flow" d="M632 190 L638 196 L649 184"/>
+  <circle class="core" cx="640" cy="230" r="16"/>
+  <path class="flow" d="M632 230 L638 236 L649 224"/>
+  <text x="640" y="280" text-anchor="middle" class="m s">dependable</text>
+  <text x="640" y="298" text-anchor="middle" class="m s">outcomes</text>
+  <text x="20" y="362" class="m xs">Conceptual. Shapes show relative capacity, not measured volumes.</text>
+</svg>

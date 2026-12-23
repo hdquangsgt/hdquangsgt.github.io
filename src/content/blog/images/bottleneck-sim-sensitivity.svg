@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="398" viewBox="0 0 720 398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="398"/>
+  <style>
+    .s1 { stroke: #a85f00; } .f1 { fill: #a85f00; }
+    .s2 { stroke: #1f5fbf; } .f2 { fill: #1f5fbf; }
+    .s3 { stroke: #0a8058; } .f3 { fill: #0a8058; }
+    .ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .grid { stroke: #8a9099; stroke-opacity: 0.25; stroke-width: 1; }
+    .axis { stroke: #8a9099; stroke-width: 1; }
+    .shade { fill: #a85f00; fill-opacity: 0.07; }
+    .ring { stroke: var(--color-bg, #ffffff); stroke-width: 2; }
+    .whisk { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; }
+    @media (prefers-color-scheme: dark) {
+      .s1 { stroke: #c4842a; } .f1 { fill: #c4842a; }
+      .s2 { stroke: #5b8ce0; } .f2 { fill: #5b8ce0; }
+      .s3 { stroke: #24a374; } .f3 { fill: #24a374; }
+      .ring { stroke: var(--color-bg, #121416); }
+      .shade { fill: #c4842a; fill-opacity: 0.1; }
+      .whisk { stroke: var(--color-text-muted, #a2a9b1); }
+    }
+  </style>
+  <text x="20" y="30" class="t h">Where does review become the constraint? It depends on your numbers</text>
+  <line class="grid" x1="330.0" y1="52" x2="330.0" y2="290"/>
+  <text x="330" y="308" text-anchor="middle" class="m xs">1×</text>
+  <line class="grid" x1="380.0" y1="52" x2="380.0" y2="290"/>
+  <text x="380" y="308" text-anchor="middle" class="m xs">2×</text>
+  <line class="grid" x1="430.0" y1="52" x2="430.0" y2="290"/>
+  <text x="430" y="308" text-anchor="middle" class="m xs">3×</text>
+  <line class="grid" x1="480.0" y1="52" x2="480.0" y2="290"/>
+  <text x="480" y="308" text-anchor="middle" class="m xs">4×</text>
+  <line class="grid" x1="530.0" y1="52" x2="530.0" y2="290"/>
+  <text x="530" y="308" text-anchor="middle" class="m xs">5×</text>
+  <line class="grid" x1="580.0" y1="52" x2="580.0" y2="290"/>
+  <text x="580" y="308" text-anchor="middle" class="m xs">6×</text>
+  <line class="grid" x1="630.0" y1="52" x2="630.0" y2="290"/>
+  <text x="630" y="308" text-anchor="middle" class="m xs">7×</text>
+  <line class="grid" x1="680.0" y1="52" x2="680.0" y2="290"/>
+  <text x="680" y="308" text-anchor="middle" class="m xs">8×</text>
+  <text x="505" y="328" text-anchor="middle" class="m xs">AI speedup at which a typical change waits more than a day for review</text>
+  <text x="20" y="74" class="t xs h">Default assumptions</text>
+  <circle class="f3 ring" cx="430.0" cy="70" r="6"><title>Default assumptions: 3×</title></circle>
+  <text x="442" y="74" class="t xs">3×</text>
+  <text x="20" y="108" class="t xs">AI writes 30% more lines per feature</text>
+  <circle class="f2 ring" cx="405.0" cy="104" r="6"><title>AI writes 30% more lines per feature: 2.5×</title></circle>
+  <text x="417" y="108" class="t xs">2.5×</text>
+  <text x="20" y="142" class="t xs">Review budget 15% of the day, not 20%</text>
+  <circle class="f2 ring" cx="380.0" cy="138" r="6"><title>Review budget 15% of the day, not 20%: 2×</title></circle>
+  <text x="392" y="142" class="t xs">2×</text>
+  <text x="20" y="176" class="t xs">Review budget 25% of the day</text>
+  <circle class="f2 ring" cx="505.0" cy="172" r="6"><title>Review budget 25% of the day: 4.5×</title></circle>
+  <text x="517" y="176" class="t xs">4.5×</text>
+  <text x="20" y="210" class="t xs">Reviewers read 300 lines/hour, not 200</text>
+  <circle class="f2 ring" cx="480.0" cy="206" r="6"><title>Reviewers read 300 lines/hour, not 200: 4×</title></circle>
+  <text x="492" y="210" class="t xs">4×</text>
+  <text x="20" y="244" class="t xs">No rushed reviews after long waits</text>
+  <circle class="f2 ring" cx="430.0" cy="240" r="6"><title>No rushed reviews after long waits: 3×</title></circle>
+  <text x="442" y="244" class="t xs">3×</text>
+  <text x="20" y="278" class="t xs">Half the defects (4 per 1,000 lines)</text>
+  <circle class="f2 ring" cx="430.0" cy="274" r="6"><title>Half the defects (4 per 1,000 lines): 3×</title></circle>
+  <text x="442" y="278" class="t xs">3×</text>
+  <text x="20" y="366" class="m xs">Review capacity and review speed move the crossover most; defect rate and rushed reviews barely move it.</text>
+  <text x="20" y="384" class="m xs">Each row changes one assumption from the default (green). Grid of speedups checked: 1× to 8× in half steps.</text>
+</svg>

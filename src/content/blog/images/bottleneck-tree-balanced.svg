@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="472" viewBox="0 0 720 472" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="472"/>
+  <text x="20" y="30" class="t h">Growth that holds: every layer sized to the load on it</text>
+  <g transform="translate(0 22)">
+  <circle class="core" cx="90" cy="96" r="26"/>
+  <circle class="core" cx="130" cy="74" r="30"/>
+  <circle class="core" cx="175" cy="64" r="32"/>
+  <circle class="core" cx="220" cy="74" r="30"/>
+  <circle class="core" cx="260" cy="96" r="26"/>
+  <circle class="core" cx="120" cy="112" r="22"/>
+  <circle class="core" cx="230" cy="112" r="22"/>
+  <path class="woodg" d="M150 190 C 120 160, 100 130, 92 112"/>
+  <path class="woodg" d="M165 190 C 150 150, 132 110, 130 92"/>
+  <path class="woodg" d="M175 190 L 175 84"/>
+  <path class="woodg" d="M185 190 C 200 150, 218 110, 220 92"/>
+  <path class="woodg" d="M200 190 C 230 160, 250 130, 258 112"/>
+  <rect class="core" x="140" y="186" width="70" height="126" rx="8"/>
+  <line class="dash" x1="30" y1="312" x2="320" y2="312"/>
+  <path class="woodg" d="M150 312 C 120 340, 80 356, 40 366"/>
+  <path class="woodg" d="M160 312 C 140 350, 120 380, 100 398"/>
+  <path class="woodg" d="M175 312 L 175 400"/>
+  <path class="woodg" d="M190 312 C 210 350, 230 380, 250 398"/>
+  <path class="woodg" d="M200 312 C 230 340, 270 356, 310 366"/>
+  <rect class="core" x="350" y="44" width="352" height="54" rx="8"/>
+  <text x="364" y="66" class="t h s">Leaves</text>
+  <text x="364" y="86" class="m xs">teams can absorb and govern the change</text>
+  <rect class="core" x="350" y="124" width="352" height="54" rx="8"/>
+  <text x="364" y="146" class="t h s">Branches</text>
+  <text x="364" y="166" class="m xs">verification scales with generation</text>
+  <rect class="core" x="350" y="214" width="352" height="54" rx="8"/>
+  <text x="364" y="236" class="t h s">Trunk</text>
+  <text x="364" y="256" class="m xs">AI creation, still growing</text>
+  <rect class="core" x="350" y="324" width="352" height="54" rx="8"/>
+  <text x="364" y="346" class="t h s">Roots</text>
+  <text x="364" y="366" class="m xs">power, chips and capital that keep up</text>
+  </g>
+  <text x="20" y="458" class="m xs">The goal is not equal size. It is enough capacity in each layer for the demand the trunk creates.</text>
+</svg>

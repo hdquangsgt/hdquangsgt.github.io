@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="412"/>
+  <text x="20" y="30" class="t h">From many AI findings to evidence a client can check</text>
+  <text x="20" y="62" class="t h s">AI review and security scan</text>
+  <rect class="warn" x="20" y="74" width="150" height="32" rx="5"/>
+  <text x="32" y="95" class="t xs h">SEC-012</text>
+  <text x="158" y="95" text-anchor="end" class="m xs">high</text>
+  <rect class="warn" x="20" y="114" width="150" height="32" rx="5"/>
+  <text x="32" y="135" class="t xs h">SEC-019</text>
+  <text x="158" y="135" text-anchor="end" class="m xs">high</text>
+  <rect class="box" x="20" y="154" width="150" height="32" rx="5"/>
+  <text x="32" y="175" class="t xs h">REV-031</text>
+  <text x="158" y="175" text-anchor="end" class="m xs">medium</text>
+  <rect class="core" x="20" y="194" width="150" height="32" rx="5"/>
+  <text x="32" y="215" class="t xs h">REV-044</text>
+  <text x="158" y="215" text-anchor="end" class="m xs">low</text>
+  <rect class="core" x="20" y="234" width="150" height="32" rx="5"/>
+  <text x="32" y="255" class="t xs h">REV-052</text>
+  <text x="158" y="255" text-anchor="end" class="m xs">low</text>
+  <rect class="box" x="20" y="274" width="150" height="32" rx="5"/>
+  <text x="32" y="295" class="t xs h">…</text>
+  <text x="158" y="295" text-anchor="end" class="m xs"></text>
+  <path class="line" d="M174 190 L206 190" marker-end="url(#a)"/>
+  <rect class="box" x="208" y="54" width="262" height="292" rx="10"/>
+  <text x="224" y="80" class="t h s">証跡 · one record per finding</text>
+  <rect class="obs" x="222" y="96" width="234" height="52" rx="6"/>
+  <text x="234" y="114" class="t xs h">1 Resolved 問題の解消</text>
+  <text x="234" y="129" class="m xs">repro test: fails before, passes after;</text>
+  <text x="234" y="143" class="m xs">re-scan: finding gone</text>
+  <rect class="obs" x="222" y="156" width="234" height="52" rx="6"/>
+  <text x="234" y="174" class="t xs h">2 No impact 既存影響なし</text>
+  <text x="234" y="189" class="m xs">original tests on new code: all pass;</text>
+  <text x="234" y="203" class="m xs">affected features listed</text>
+  <rect class="obs" x="222" y="216" width="234" height="52" rx="6"/>
+  <text x="234" y="234" class="t xs h">3 Architecture</text>
+  <text x="234" y="249" class="m xs">no new layer violations;</text>
+  <text x="234" y="263" class="m xs">public functions unchanged</text>
+  <rect class="ext" x="222" y="276" width="234" height="52" rx="6"/>
+  <text x="234" y="294" class="t xs h">4 Developer sign-off 確認者</text>
+  <text x="234" y="309" class="m xs">root cause, user impact, residual</text>
+  <text x="234" y="323" class="m xs">risk, name and date</text>
+  <path class="line" d="M472 150 L504 120" marker-end="url(#a)"/>
+  <path class="line" d="M472 250 L504 280" marker-end="url(#a)"/>
+  <rect class="warn" x="506" y="66" width="196" height="108" rx="8"/>
+  <text x="520" y="90" class="t h s">High severity</text>
+  <text x="520" y="112" class="m xs">client reads the full</text>
+  <text x="520" y="128" class="m xs">record, then the diff</text>
+  <text x="520" y="156" class="wt xs h">deep check, few items</text>
+  <rect class="core" x="506" y="226" width="196" height="108" rx="8"/>
+  <text x="520" y="250" class="t h s">Medium and low</text>
+  <text x="520" y="272" class="m xs">client reads the summary</text>
+  <text x="520" y="288" class="m xs">and samples records</text>
+  <text x="520" y="316" class="gt xs h">light check, many items</text>
+  <text x="20" y="380" class="m xs">Machine checks gather the evidence; a developer signs each record. The client reviews evidence, not every line,</text>
+  <text x="20" y="398" class="m xs">which spreads the review load as the request asks. Finding IDs are illustrative.</text>
+</svg>

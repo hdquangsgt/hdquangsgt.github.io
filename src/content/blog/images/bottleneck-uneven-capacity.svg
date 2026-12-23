@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="356" viewBox="0 0 720 356" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="356"/>
+  <text x="20" y="30" class="t h">The whole system moves at the pace of its narrowest layer</text>
+  <text x="20" y="60" class="t h">Before: creation is the constraint</text>
+  <text x="20" y="101" class="m s">Infrastructure</text>
+  <rect class="track" x="130" y="82" width="198" height="28" rx="4"/>
+  <rect class="barm" x="130" y="82" width="110" height="28" rx="4"/>
+  <text x="246" y="101" class="m s">5</text>
+  <text x="20" y="147" class="m s">Creation</text>
+  <rect class="track" x="130" y="128" width="198" height="28" rx="4"/>
+  <rect class="barw" x="130" y="128" width="66" height="28" rx="4"/>
+  <text x="202" y="147" class="m s">3</text>
+  <text x="20" y="193" class="m s">Verification</text>
+  <rect class="track" x="130" y="174" width="198" height="28" rx="4"/>
+  <rect class="barm" x="130" y="174" width="88" height="28" rx="4"/>
+  <text x="224" y="193" class="m s">4</text>
+  <text x="20" y="239" class="m s">Adoption</text>
+  <rect class="track" x="130" y="220" width="198" height="28" rx="4"/>
+  <rect class="barm" x="130" y="220" width="99" height="28" rx="4"/>
+  <text x="235" y="239" class="m s">4.5</text>
+  <path class="wdash" d="M196 74 L196 268"/>
+  <text x="196" y="288" text-anchor="middle" class="wt s h">system throughput ≈ 3</text>
+  <text x="370" y="60" class="t h">After AI triples creation</text>
+  <text x="370" y="101" class="m s">Infrastructure</text>
+  <rect class="track" x="480" y="82" width="198" height="28" rx="4"/>
+  <rect class="barm" x="480" y="82" width="110" height="28" rx="4"/>
+  <text x="596" y="101" class="m s">5</text>
+  <text x="370" y="147" class="m s">Creation</text>
+  <rect class="track" x="480" y="128" width="198" height="28" rx="4"/>
+  <rect class="barg" x="480" y="128" width="198" height="28" rx="4"/>
+  <text x="684" y="147" class="m s">9</text>
+  <text x="370" y="193" class="m s">Verification</text>
+  <rect class="track" x="480" y="174" width="198" height="28" rx="4"/>
+  <rect class="barw" x="480" y="174" width="77" height="28" rx="4"/>
+  <text x="563" y="193" class="m s">3.5</text>
+  <text x="370" y="239" class="m s">Adoption</text>
+  <rect class="track" x="480" y="220" width="198" height="28" rx="4"/>
+  <rect class="barm" x="480" y="220" width="99" height="28" rx="4"/>
+  <text x="585" y="239" class="m s">4.5</text>
+  <path class="wdash" d="M557 74 L557 268"/>
+  <text x="557" y="288" text-anchor="middle" class="wt s h">system throughput ≈ 3.5</text>
+  <text x="20" y="324" class="m xs">Illustrative capacities, not data. Creation went from 3 to 9; the system only went from 3 to 3.5,</text>
+  <text x="20" y="342" class="m xs">and the constraint moved to verification. Amber marks the binding layer.</text>
+</svg>

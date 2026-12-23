@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="394" viewBox="0 0 720 394" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="394"/>
+  <style>
+    .s1 { stroke: #a85f00; } .f1 { fill: #a85f00; }
+    .s2 { stroke: #1f5fbf; } .f2 { fill: #1f5fbf; }
+    .s3 { stroke: #0a8058; } .f3 { fill: #0a8058; }
+    .ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .grid { stroke: #8a9099; stroke-opacity: 0.25; stroke-width: 1; }
+    .axis { stroke: #8a9099; stroke-width: 1; }
+    .shade { fill: #a85f00; fill-opacity: 0.07; }
+    .ring { stroke: var(--color-bg, #ffffff); stroke-width: 2; }
+    .whisk { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; }
+    @media (prefers-color-scheme: dark) {
+      .s1 { stroke: #c4842a; } .f1 { fill: #c4842a; }
+      .s2 { stroke: #5b8ce0; } .f2 { fill: #5b8ce0; }
+      .s3 { stroke: #24a374; } .f3 { fill: #24a374; }
+      .ring { stroke: var(--color-bg, #121416); }
+      .shade { fill: #c4842a; fill-opacity: 0.1; }
+      .whisk { stroke: var(--color-text-muted, #a2a9b1); }
+    }
+  </style>
+  <text x="20" y="30" class="t h">AI writes code 4× faster: what each practice changes (simulated, mean of 20 runs)</text>
+  <text x="210" y="62" class="t xs h">Median lead time, days</text>
+  <text x="20" y="91" class="t xs">Pre-AI team (1×)</text>
+  <rect class="track" x="210" y="80" width="130" height="14" rx="2"/>
+  <rect class="barm" x="210" y="80" width="50.4" height="14" rx="2"><title>Pre-AI team (1×): 4.7</title></rect>
+  <line class="whisk" x1="254.7" y1="87" x2="264.2" y2="87"/>
+  <text x="346" y="91" class="t xs">4.7</text>
+  <text x="20" y="125" class="t xs h">AI speedup only</text>
+  <rect class="track" x="210" y="114" width="130" height="14" rx="2"/>
+  <rect class="barw" x="210" y="114" width="103.5" height="14" rx="2"><title>AI speedup only: 9.6</title></rect>
+  <line class="whisk" x1="291.2" y1="121" x2="340.0" y2="121"/>
+  <text x="346" y="125" class="t xs">9.6</text>
+  <text x="20" y="159" class="t xs">Cap open changes</text>
+  <rect class="track" x="210" y="148" width="130" height="14" rx="2"/>
+  <rect class="barb" x="210" y="148" width="28.4" height="14" rx="2"><title>Cap open changes: 2.6</title></rect>
+  <line class="whisk" x1="237.1" y1="155" x2="239.8" y2="155"/>
+  <text x="346" y="159" class="t xs">2.6</text>
+  <text x="20" y="193" class="t xs">Risk routing + evidence</text>
+  <rect class="track" x="210" y="182" width="130" height="14" rx="2"/>
+  <rect class="barb" x="210" y="182" width="30.0" height="14" rx="2"><title>Risk routing + evidence: 2.8</title></rect>
+  <line class="whisk" x1="231.7" y1="189" x2="249.3" y2="189"/>
+  <text x="346" y="193" class="t xs">2.8</text>
+  <text x="20" y="227" class="t xs">AI pre-review</text>
+  <rect class="track" x="210" y="216" width="130" height="14" rx="2"/>
+  <rect class="barb" x="210" y="216" width="73.9" height="14" rx="2"><title>AI pre-review: 6.8</title></rect>
+  <line class="whisk" x1="272.3" y1="223" x2="312.9" y2="223"/>
+  <text x="346" y="227" class="t xs">6.8</text>
+  <text x="20" y="261" class="t xs">Small changes + evidence</text>
+  <rect class="track" x="210" y="250" width="130" height="14" rx="2"/>
+  <rect class="barb" x="210" y="250" width="117.0" height="14" rx="2"><title>Small changes + evidence: 10.8</title></rect>
+  <line class="whisk" x1="277.7" y1="257" x2="340.0" y2="257"/>
+  <text x="346" y="261" class="t xs">10.8</text>
+  <text x="20" y="295" class="t xs h">Combined (no forced split)</text>
+  <rect class="track" x="210" y="284" width="130" height="14" rx="2"/>
+  <rect class="barg" x="210" y="284" width="21.6" height="14" rx="2"><title>Combined (no forced split): 2.0</title></rect>
+  <line class="whisk" x1="230.3" y1="291" x2="233.0" y2="291"/>
+  <text x="346" y="295" class="t xs">2.0</text>
+  <text x="20" y="329" class="t xs">Combined + small changes</text>
+  <rect class="track" x="210" y="318" width="130" height="14" rx="2"/>
+  <rect class="barg" x="210" y="318" width="22.3" height="14" rx="2"><title>Combined + small changes: 2.1</title></rect>
+  <line class="whisk" x1="231.7" y1="325" x2="233.0" y2="325"/>
+  <text x="346" y="329" class="t xs">2.1</text>
+  <text x="382" y="62" class="t xs h">Escaped defects per feature</text>
+  <rect class="track" x="382" y="80" width="130" height="14" rx="2"/>
+  <rect class="barm" x="382" y="80" width="107.7" height="14" rx="2"><title>Pre-AI team (1×): 0.83</title></rect>
+  <text x="518" y="91" class="t xs">0.83</text>
+  <rect class="track" x="382" y="114" width="130" height="14" rx="2"/>
+  <rect class="barw" x="382" y="114" width="117.7" height="14" rx="2"><title>AI speedup only: 0.91</title></rect>
+  <text x="518" y="125" class="t xs">0.91</text>
+  <rect class="track" x="382" y="148" width="130" height="14" rx="2"/>
+  <rect class="barb" x="382" y="148" width="104.9" height="14" rx="2"><title>Cap open changes: 0.81</title></rect>
+  <text x="518" y="159" class="t xs">0.81</text>
+  <rect class="track" x="382" y="182" width="130" height="14" rx="2"/>
+  <rect class="barb" x="382" y="182" width="107.2" height="14" rx="2"><title>Risk routing + evidence: 0.82</title></rect>
+  <text x="518" y="193" class="t xs">0.82</text>
+  <rect class="track" x="382" y="216" width="130" height="14" rx="2"/>
+  <rect class="barb" x="382" y="216" width="85.0" height="14" rx="2"><title>AI pre-review: 0.65</title></rect>
+  <text x="518" y="227" class="t xs">0.65</text>
+  <rect class="track" x="382" y="250" width="130" height="14" rx="2"/>
+  <rect class="barb" x="382" y="250" width="87.4" height="14" rx="2"><title>Small changes + evidence: 0.67</title></rect>
+  <text x="518" y="261" class="t xs">0.67</text>
+  <rect class="track" x="382" y="284" width="130" height="14" rx="2"/>
+  <rect class="barg" x="382" y="284" width="73.4" height="14" rx="2"><title>Combined (no forced split): 0.56</title></rect>
+  <text x="518" y="295" class="t xs">0.56</text>
+  <rect class="track" x="382" y="318" width="130" height="14" rx="2"/>
+  <rect class="barg" x="382" y="318" width="53.0" height="14" rx="2"><title>Combined + small changes: 0.41</title></rect>
+  <text x="518" y="329" class="t xs">0.41</text>
+  <text x="554" y="62" class="t xs h">Features per week</text>
+  <rect class="track" x="554" y="80" width="130" height="14" rx="2"/>
+  <rect class="barm" x="554" y="80" width="38.1" height="14" rx="2"><title>Pre-AI team (1×): 8.8</title></rect>
+  <text x="690" y="91" class="t xs">8.8</text>
+  <rect class="track" x="554" y="114" width="130" height="14" rx="2"/>
+  <rect class="barw" x="554" y="114" width="93.5" height="14" rx="2"><title>AI speedup only: 21.6</title></rect>
+  <text x="690" y="125" class="t xs">21.6</text>
+  <rect class="track" x="554" y="148" width="130" height="14" rx="2"/>
+  <rect class="barb" x="554" y="148" width="92.3" height="14" rx="2"><title>Cap open changes: 21.3</title></rect>
+  <text x="690" y="159" class="t xs">21.3</text>
+  <rect class="track" x="554" y="182" width="130" height="14" rx="2"/>
+  <rect class="barb" x="554" y="182" width="101.2" height="14" rx="2"><title>Risk routing + evidence: 23.3</title></rect>
+  <text x="690" y="193" class="t xs">23.3</text>
+  <rect class="track" x="554" y="216" width="130" height="14" rx="2"/>
+  <rect class="barb" x="554" y="216" width="95.9" height="14" rx="2"><title>AI pre-review: 22.1</title></rect>
+  <text x="690" y="227" class="t xs">22.1</text>
+  <rect class="track" x="554" y="250" width="130" height="14" rx="2"/>
+  <rect class="barb" x="554" y="250" width="87.3" height="14" rx="2"><title>Small changes + evidence: 20.2</title></rect>
+  <text x="690" y="261" class="t xs">20.2</text>
+  <rect class="track" x="554" y="284" width="130" height="14" rx="2"/>
+  <rect class="barg" x="554" y="284" width="101.0" height="14" rx="2"><title>Combined (no forced split): 23.3</title></rect>
+  <text x="690" y="295" class="t xs">23.3</text>
+  <rect class="track" x="554" y="318" width="130" height="14" rx="2"/>
+  <rect class="barg" x="554" y="318" width="88.1" height="14" rx="2"><title>Combined + small changes: 20.3</title></rect>
+  <text x="690" y="329" class="t xs">20.3</text>
+  <text x="20" y="362" class="m xs">Grey: no AI. Amber: AI speedup with nothing else changed. Blue: one practice. Green: practices combined. The thin line on</text>
+  <text x="20" y="380" class="m xs">lead time is the range across the 20 runs. Lower is better for the first two charts, higher for the third.</text>
+</svg>

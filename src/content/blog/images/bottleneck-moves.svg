@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="436" viewBox="0 0 720 436" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="436"/>
+  <text x="20" y="30" class="t h">Relieve one constraint and the next one becomes visible</text>
+  <text x="255" y="64" text-anchor="middle" class="m s h">Write code</text>
+  <text x="385" y="64" text-anchor="middle" class="m s h">Review</text>
+  <text x="515" y="64" text-anchor="middle" class="m s h">Test &amp; secure</text>
+  <text x="645" y="64" text-anchor="middle" class="m s h">Release</text>
+  <text x="20" y="125" class="t s h">1 · Before AI coding</text>
+  <rect class="warn" x="200" y="112" width="110" height="16" rx="5"/>
+  <path class="line" d="M311 120 L328 120" marker-end="url(#a)"/>
+  <rect class="box" x="330" y="98" width="110" height="44" rx="5"/>
+  <path class="line" d="M441 120 L458 120" marker-end="url(#a)"/>
+  <rect class="box" x="460" y="98" width="110" height="44" rx="5"/>
+  <path class="line" d="M571 120 L588 120" marker-end="url(#a)"/>
+  <rect class="box" x="590" y="98" width="110" height="44" rx="5"/>
+  <text x="255" y="162" text-anchor="middle" class="wt xs h">binding constraint</text>
+  <text x="20" y="225" class="t s h">2 · AI speeds up writing</text>
+  <rect class="core" x="200" y="188" width="110" height="64" rx="5"/>
+  <path class="line" d="M311 220 L328 220" marker-end="url(#a)"/>
+  <rect class="warn" x="330" y="212" width="110" height="16" rx="5"/>
+  <path class="line" d="M441 220 L458 220" marker-end="url(#a)"/>
+  <rect class="box" x="460" y="198" width="110" height="44" rx="5"/>
+  <path class="line" d="M571 220 L588 220" marker-end="url(#a)"/>
+  <rect class="box" x="590" y="198" width="110" height="44" rx="5"/>
+  <text x="385" y="262" text-anchor="middle" class="wt xs h">binding constraint</text>
+  <text x="20" y="325" class="t s h">3 · Review gets tooling</text>
+  <rect class="core" x="200" y="288" width="110" height="64" rx="5"/>
+  <path class="line" d="M311 320 L328 320" marker-end="url(#a)"/>
+  <rect class="box" x="330" y="298" width="110" height="44" rx="5"/>
+  <path class="line" d="M441 320 L458 320" marker-end="url(#a)"/>
+  <rect class="warn" x="460" y="312" width="110" height="16" rx="5"/>
+  <path class="line" d="M571 320 L588 320" marker-end="url(#a)"/>
+  <rect class="box" x="590" y="298" width="110" height="44" rx="5"/>
+  <text x="515" y="362" text-anchor="middle" class="wt xs h">binding constraint</text>
+  <text x="20" y="404" class="m xs">Conceptual. Frame 3 is one possible next step, not a forecast: which stage binds next depends on the team,</text>
+  <text x="20" y="422" class="m xs">the system and its controls. Bar height shows relative capacity.</text>
+</svg>

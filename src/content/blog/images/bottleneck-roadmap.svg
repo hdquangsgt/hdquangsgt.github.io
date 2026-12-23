@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="422" viewBox="0 0 720 422" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="422"/>
+  <text x="20" y="30" class="t h">A mitigation roadmap</text>
+  <text x="20" y="62" class="t h s">Now · first 30 days</text>
+  <rect class="core" x="20" y="74" width="218" height="56" rx="8"/>
+  <text x="32" y="98" class="t xs">Baseline lead time, review wait,</text>
+  <text x="32" y="116" class="t xs">change failure rate, rework</text>
+  <rect class="core" x="20" y="140" width="218" height="56" rx="8"/>
+  <text x="32" y="164" class="t xs">Write acceptance criteria</text>
+  <text x="32" y="182" class="t xs">before delegating to an agent</text>
+  <rect class="core" x="20" y="206" width="218" height="56" rx="8"/>
+  <text x="32" y="230" class="t xs">Cap change size; label</text>
+  <text x="32" y="248" class="t xs">AI-assisted changes</text>
+  <rect class="core" x="20" y="272" width="218" height="56" rx="8"/>
+  <text x="32" y="296" class="t xs">Turn on secret and</text>
+  <text x="32" y="314" class="t xs">dependency scanning in CI</text>
+  <path class="line" d="M240 200 L250 200" marker-end="url(#a)"/>
+  <text x="252" y="62" class="t h s">Next · 1–3 months</text>
+  <rect class="obs" x="252" y="74" width="218" height="56" rx="8"/>
+  <text x="264" y="98" class="t xs">Risk tiers with review</text>
+  <text x="264" y="116" class="t xs">rules per tier</text>
+  <rect class="obs" x="252" y="140" width="218" height="56" rx="8"/>
+  <text x="264" y="164" class="t xs">Evidence pack in the</text>
+  <text x="264" y="182" class="t xs">pull-request template</text>
+  <rect class="obs" x="252" y="206" width="218" height="56" rx="8"/>
+  <text x="264" y="230" class="t xs">AI pre-review on the</text>
+  <text x="264" y="248" class="t xs">low-risk tier, measured</text>
+  <rect class="obs" x="252" y="272" width="218" height="56" rx="8"/>
+  <text x="264" y="296" class="t xs">Tests for critical paths</text>
+  <text x="264" y="314" class="t xs">before more generation</text>
+  <path class="line" d="M472 200 L482 200" marker-end="url(#a)"/>
+  <text x="484" y="62" class="t h s">Later · 3–12 months</text>
+  <rect class="ext" x="484" y="74" width="218" height="56" rx="8"/>
+  <text x="496" y="98" class="t xs">Shared context files and</text>
+  <text x="496" y="116" class="t xs">architecture notes for agents</text>
+  <rect class="ext" x="484" y="140" width="218" height="56" rx="8"/>
+  <text x="496" y="164" class="t xs">Staged rollout, flags and</text>
+  <text x="496" y="182" class="t xs">automated rollback</text>
+  <rect class="ext" x="484" y="206" width="218" height="56" rx="8"/>
+  <text x="496" y="230" class="t xs">Review tooling that shows</text>
+  <text x="496" y="248" class="t xs">risk per file</text>
+  <rect class="ext" x="484" y="272" width="218" height="56" rx="8"/>
+  <text x="496" y="296" class="t xs">Incidents feed back into</text>
+  <text x="496" y="314" class="t xs">tests and context</text>
+  <path class="dash" d="M690 340 L690 356 L32 356 L32 340" marker-end="url(#a)"/>
+  <text x="360" y="378" text-anchor="middle" class="m xs h">re-measure after each step: the constraint will move</text>
+  <text x="20" y="408" class="m xs">My suggested order, not a standard. Timelines depend on team size and risk; skip what you already have.</text>
+</svg>

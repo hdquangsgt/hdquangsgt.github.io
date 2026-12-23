@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="398" viewBox="0 0 720 398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">
+  <style>
+    .bg { fill: var(--color-bg, #ffffff); }
+    .box { fill: #f5f5f2; stroke: #8a9099; stroke-width: 1.4; }
+    .core { fill: #e9f5f0; stroke: #0b6b52; stroke-width: 1.8; }
+    .warn { fill: #fdf3e3; stroke: #a85f00; stroke-width: 1.8; }
+    .obs { fill: #edf3fc; stroke: #1f5fbf; stroke-width: 1.6; }
+    .ext { fill: #f4eefb; stroke: #7a3fb8; stroke-width: 1.8; }
+    .os { fill: #fcefea; stroke: #a33f1c; stroke-width: 1.6; }
+    .hyp { fill: none; stroke: #8a9099; stroke-width: 1.4; stroke-dasharray: 6 4; }
+    .zone { fill: none; stroke: #8a9099; stroke-width: 1.3; stroke-dasharray: 3 4; }
+    .barg { fill: #0b6b52; }
+    .barw { fill: #a85f00; }
+    .barb { fill: #1f5fbf; }
+    .barm { fill: #c9ccd1; }
+    .track { fill: #ecebe6; }
+    .t { fill: var(--color-text, #1d1f22); }
+    .m { fill: var(--color-text-muted, #595f67); }
+    .gt { fill: #0b6b52; }
+    .wt { fill: #a85f00; }
+    .bt { fill: #1f5fbf; }
+    .pt { fill: #7a3fb8; }
+    .h { font-weight: 700; }
+    .n { font-weight: 400; }
+    .l { font-size: 18px; }
+    .xl { font-size: 30px; font-weight: 700; }
+    .s { font-size: 13px; }
+    .xs { font-size: 12px; }
+    .line { stroke: var(--color-text-muted, #595f67); stroke-width: 1.8; fill: none; }
+    .thin { stroke: var(--color-text-muted, #595f67); stroke-width: 1.2; fill: none; }
+    .dash { stroke: var(--color-text-muted, #595f67); stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; }
+    .flow { stroke: #0b6b52; stroke-width: 2.4; fill: none; }
+    .wline { stroke: #a85f00; stroke-width: 1.8; fill: none; }
+    .wdash { stroke: #a85f00; stroke-width: 1.8; fill: none; stroke-dasharray: 5 4; }
+    .wood { stroke: #a85f00; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .woodg { stroke: #0b6b52; stroke-width: 3; fill: none; stroke-linecap: round; }
+    .arrow { fill: var(--color-text-muted, #595f67); }
+    .arrowg { fill: #0b6b52; }
+    .arroww { fill: #a85f00; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: var(--color-bg, #121416); }
+      .box { fill: #1a1d20; stroke: #6b737c; }
+      .core { fill: #13291f; stroke: #6fd3ae; }
+      .warn { fill: #2e2410; stroke: #f0b45a; }
+      .obs { fill: #17233a; stroke: #8ab6ff; }
+      .ext { fill: #241b33; stroke: #c6a2f5; }
+      .os { fill: #301c15; stroke: #f3a184; }
+      .hyp { stroke: #8a929b; }
+      .zone { stroke: #6b737c; }
+      .barg { fill: #6fd3ae; }
+      .barw { fill: #f0b45a; }
+      .barb { fill: #8ab6ff; }
+      .barm { fill: #4a5058; }
+      .track { fill: #23262a; }
+      .t { fill: var(--color-text, #e4e6e8); }
+      .m { fill: var(--color-text-muted, #a2a9b1); }
+      .gt { fill: #6fd3ae; }
+      .wt { fill: #f0b45a; }
+      .bt { fill: #8ab6ff; }
+      .pt { fill: #c6a2f5; }
+      .line, .thin, .dash { stroke: var(--color-text-muted, #a2a9b1); }
+      .flow { stroke: #6fd3ae; }
+      .wline, .wdash, .wood { stroke: #f0b45a; }
+      .woodg { stroke: #6fd3ae; }
+      .arrow { fill: var(--color-text-muted, #a2a9b1); }
+      .arrowg { fill: #6fd3ae; }
+      .arroww { fill: #f0b45a; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrow"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arrowg"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="arroww"/></marker>
+  </defs>
+  <rect class="bg" width="720" height="398"/>
+  <text x="20" y="30" class="t h">Architecture as code: rules the agent cannot quietly break</text>
+  <rect class="box" x="40" y="60" width="170" height="56" rx="8"/>
+  <text x="125" y="83" text-anchor="middle" class="t h">api layer</text>
+  <text x="125" y="103" text-anchor="middle" class="m s">routes, validation</text>
+  <rect class="box" x="40" y="176" width="170" height="56" rx="8"/>
+  <text x="125" y="199" text-anchor="middle" class="t h">db layer</text>
+  <text x="125" y="219" text-anchor="middle" class="m s">queries</text>
+  <rect class="box" x="40" y="292" width="170" height="56" rx="8"/>
+  <text x="125" y="315" text-anchor="middle" class="t h">lib layer</text>
+  <text x="125" y="335" text-anchor="middle" class="m s">shared helpers</text>
+  <path class="flow" d="M125 118 L125 172" marker-end="url(#ag)"/>
+  <path class="flow" d="M125 234 L125 288" marker-end="url(#ag)"/>
+  <text x="134" y="150" class="gt xs h">allowed</text>
+  <text x="134" y="266" class="gt xs h">allowed</text>
+  <path class="wline" d="M212 196 C 270 190, 270 96, 214 90" marker-end="url(#aw)" stroke-dasharray="6 4"/>
+  <text x="262" y="136" class="wt s h">db → api</text>
+  <text x="262" y="154" class="wt xs">added by the</text>
+  <text x="262" y="170" class="wt xs h">AI fix: blocked</text>
+  <rect class="ext" x="380" y="60" width="322" height="64" rx="8"/>
+  <text x="394" y="84" class="t h s">Dependency rules in the repo</text>
+  <text x="394" y="102" class="m xs">architecture.json says which layer may import</text>
+  <text x="394" y="117" class="m xs">which; CI checks every change</text>
+  <rect class="ext" x="380" y="134" width="322" height="64" rx="8"/>
+  <text x="394" y="158" class="t h s">Public API diff</text>
+  <text x="394" y="176" class="m xs">a removed or renamed export fails the record</text>
+  <text x="394" y="191" class="m xs">until a developer justifies it</text>
+  <rect class="ext" x="380" y="208" width="322" height="64" rx="8"/>
+  <text x="394" y="232" class="t h s">Decisions as agent context</text>
+  <text x="394" y="250" class="m xs">architecture decision records and conventions</text>
+  <text x="394" y="265" class="m xs">go into the agent's context</text>
+  <rect class="ext" x="380" y="282" width="322" height="64" rx="8"/>
+  <text x="394" y="306" class="t h s">Owners on the boundaries</text>
+  <text x="394" y="324" class="m xs">CODEOWNERS routes changes to layer boundaries</text>
+  <text x="394" y="339" class="m xs">to the people who own them</text>
+  <text x="20" y="384" class="m xs">Purple: what a developer sets up and owns. The check is mechanical; deciding the rules is not.</text>
+</svg>
