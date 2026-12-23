@@ -6,28 +6,28 @@
       "itemId": "8c6c77d515879e339cba",
       "url": "https://qiita.com/Quang-Developer/items/8c6c77d515879e339cba",
       "title": "Pi Agent：自由と利便性 — アーキテクチャを理解する",
-      "hash": "346dadc586ae8bf0c8f23016e84bb3154e65b6c377bb1e0d5a2c8d2f8614f473"
+      "hash": "9ccee087e29ecce9186e6c21b699fdf72cfeabeea8431b53a3e1f03657b2be2e"
     },
     "pi-agent-freedom-vs-convenience-part-2": {
       "state": "synced",
       "itemId": "c348d9dda1625fcb782d",
-      "url": "https://qiita.com/Quang-Developer/private/c348d9dda1625fcb782d",
+      "url": "https://qiita.com/Quang-Developer/items/c348d9dda1625fcb782d",
       "title": "Pi Agent：柔軟性から責任へ — 信頼できるワークフローを築く",
-      "hash": "347cff2f80159a6f90c00822eb79be73886a8e94ba5f09b3a6ca077f996fef54"
+      "hash": "817097f319a1a405aae3c9d40e0c826202933c9f2c327e37d693f639f08e9664"
     },
     "pi-durable-agents-that-survive-crashes": {
       "state": "synced",
       "itemId": "b3fa67d15aa60cbe91b8",
-      "url": "https://qiita.com/Quang-Developer/private/b3fa67d15aa60cbe91b8",
+      "url": "https://qiita.com/Quang-Developer/items/b3fa67d15aa60cbe91b8",
       "title": "Pi Durable：クラッシュを生き延びる AI エージェントを作る",
-      "hash": "29785fc8b6ce7b013359a0192f7417599fd85cf864b981ae7ccb90643b6bfcf9"
+      "hash": "50b89136a08746baf9f7c7c9d5725e6e4f2fe8f6efbbf7f94758fc8e06350077"
     },
     "understanding-thinking-effort-in-ai-agents": {
       "state": "synced",
       "itemId": "e2a79ad0ff8d3d077239",
-      "url": "https://qiita.com/Quang-Developer/private/e2a79ad0ff8d3d077239",
+      "url": "https://qiita.com/Quang-Developer/items/e2a79ad0ff8d3d077239",
       "title": "AI エージェントの Thinking Effort を理解する：開発者が知っておくべきこと",
-      "hash": "db04e444bcf1fd07a8a7581affd4ccff0577d19453483ca6caad9e70832042fe"
+      "hash": "e900af8aae7fb2c2f61ede06081cacd81521bc3d6d7cded2bb4d6a214fe1b91a"
     }
   }
 }
